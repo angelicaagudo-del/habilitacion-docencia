@@ -135,6 +135,9 @@ const ENTREVISTA_MP1707_UA3_S1 = "MP1707/MP1707-UA3-S1-Entrevista.docx";
 const FICHA_MP1707_UA3_S2_F1 = "MP1707/MP1707-UA3-S2-Ficha1.docx";
 const FICHA_MP1707_UA3_S2_F2 = "MP1707/MP1707-UA3-S2-Ficha2.docx";
 const ENTREVISTA_MP1707_UA3_S2 = "MP1707/MP1707-UA3-S2-Entrevista.docx";
+const PRES_MP1707_UA4 = "https://drive.google.com/file/d/1r5Nc9G4oj_1pqQzFK_PNEyLacx6B0TZE/view";
+const FICHA_MP1707_UA4_S1_F1 = "MP1707/MP1707-UA4-S1-Ficha1.docx";
+const FICHA_MP1707_UA4_S1_F2 = "MP1707/MP1707-UA4-S1-Ficha2.docx";
 const CRONOGRAMA_IMG = "CRONOGRAMA-CURSO.jpeg";
 const ICONOS = ["📚","✏️","💻","🎯","🧑‍🏫","🌟","📖","🎨"];
 const MODULOS = [
@@ -155,7 +158,7 @@ const MODULOS = [
 ["El mercado laboral y las oportunidades de empleo","💼 Conoce el mercado laboral."],
 ["Herramientas para la búsqueda activa de empleo","🔍 Herramientas para buscar empleo."],
 ["Diseño del itinerario profesional y desarrollo de la empleabilidad","🛤️ Diseña tu itinerario."],
-["Competencias digitales aplicadas a la búsqueda de empleo y la orientación profesional","🔒 Protección de datos."],
+["Orientación profesional, igualdad e inclusión en el acceso al empleo","❤️ Igualdad e inclusión."],
 ["Sostenibilidad y retos ambientales y sociales en el entorno profesional","🌍 Sostenibilidad en lo profesional."]]},
 {codigo:"MP1783", nombre:"Evaluación del proceso de enseñanza-aprendizaje", icono:"📊", color:"c4", desc:"⭐ Cómo evaluar y calificar - 7 unidades", uas:[
 ["Normativa y características de la evaluación en los grados A, B y C","📏 Normativa de evaluación."],
@@ -323,6 +326,14 @@ function pintarModulo(){
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA3_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Auditoría de modelos de CV)</a><br><br><a href="${FICHA_MP1707_UA3_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Candidatura a medida)</a><br><br><a href="${ENTREVISTA_MP1707_UA3_S1}" download>🎤 ➡️ Entrevista en panel - Sesión 1</a></div>
         <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="${FICHA_MP1707_UA3_S2_F1}" download>📝 ➡️ Ficha 1 - Sesión 2 (Perfil profesional digital)</a><br><br><a href="${FICHA_MP1707_UA3_S2_F2}" download>📝 ➡️ Ficha 2 - Sesión 2 (Búsqueda y seguimiento de ofertas)</a><br><br><a href="${ENTREVISTA_MP1707_UA3_S2}" download>🎤 ➡️ Entrevista en panel - Sesión 2</a></div>`;
+    } else if(m.codigo==="MP1707" && idx===3){
+      manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
+      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 4</b><br><br><a href="${PRES_MP1707_UA4}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 4</a>`;
+      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 4</b><br>Pincha en la sesión 👇
+        <div class="subtabs">
+          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
+        </div>
+        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA4_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Itinerario y vínculo con empresas)</a><br><br><a href="${FICHA_MP1707_UA4_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Innovación, emprendimiento y movilidad)</a></div>`;
     } else {
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual</b><br>Aquí va solo el manual de esta unidad.`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación</b><br>Aquí va solo la presentación de esta unidad.`;
