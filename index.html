@@ -119,7 +119,7 @@ const FICHA_MP1706_UA4_S3_F1 = "MP1706-UA4-S3-Ficha1.docx";
 const PRES_MP1706_UA5 = "https://drive.google.com/file/d/1vrrwgqZ57uadpXJfTLbMMTsCA9toib7G/view?usp=sharing";
 const FICHA_MP1706_UA5_S1_F1 = "MP1706-UA5-S1-Ficha1.docx";
 const FICHA_MP1706_UA5_S1_F2 = "MP1706-UA5-S1-Ficha2.docx";
-const MANUAL_MP1707 = "https://drive.google.com/file/d/16vGvjgDxvdZ3FkyxniMvOisUnLHqWLBE/view";
+const MANUAL_MP1707 = "MP1707/MP1707-Manual.pdf";
 const PRES_MP1707_UA1 = "https://drive.google.com/file/d/1r7itOI1-TIz5ziBsW1iL8rzvYvYUNp6Q/view?usp=sharing";
 const FICHA_MP1707_UA1_S1_F1 = "MP1707/MP1707-UA1-S1-Ficha1.docx";
 const FICHA_MP1707_UA1_S1_F2 = "MP1707/MP1707-UA1-S1-Ficha2.docx";
@@ -138,9 +138,11 @@ const ENTREVISTA_MP1707_UA3_S2 = "MP1707/MP1707-UA3-S2-Entrevista.docx";
 const PRES_MP1707_UA4 = "PEGAR_AQUI_ENLACE_DRIVE_PRESENTACION_UA4";
 const FICHA_MP1707_UA4_S1_F1 = "MP1707/MP1707-UA4-S1-Ficha1.docx";
 const FICHA_MP1707_UA4_S1_F2 = "MP1707/MP1707-UA4-S1-Ficha2.docx";
-const PRES_MP1707_UA5 = "https://drive.google.com/file/d/1eAUjeMQf5xULGQ440eZIUf3C14lFKOSr/view";
+const PRES_MP1707_UA5 = "https://drive.google.com/file/d/1QQeWPZ1klVd5oT7eTAe8nMZX804Uyb3P/view";
 const FICHA_MP1707_UA5_S1_F1 = "MP1707/MP1707-UA5-S1-Ficha1.docx";
 const FICHA_MP1707_UA5_S1_F2 = "MP1707/MP1707-UA5-S1-Ficha2.docx";
+const FICHA_MP1707_UA5_S2_F1 = "MP1707/MP1707-UA5-S2-Ficha1.docx";
+const FICHA_MP1707_UA5_S2_F2 = "MP1707/MP1707-UA5-S2-Ficha2.docx";
 const CRONOGRAMA_IMG = "CRONOGRAMA-CURSO.jpeg";
 const ICONOS = ["📚","✏️","💻","🎯","🧑‍🏫","🌟","📖","🎨"];
 const MODULOS = [
@@ -340,11 +342,13 @@ function pintarModulo(){
     } else if(m.codigo==="MP1707" && idx===4){
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 5</b><br><br><a href="${PRES_MP1707_UA5}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 5</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 5</b><br>Pincha en la sesión 👇
+      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 5</b><br>Pincha en cada sesión 👇
         <div class="subtabs">
           <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
+          <button type="button" onclick="mostrarSesion(event,'${id}','s2')">📄 Sesión 2</button>
         </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA5_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Diagnóstico digital, RGPD e IA)</a><br><br><a href="${FICHA_MP1707_UA5_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Marca profesional y bienestar digital)</a></div>`;
+        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA5_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Diagnóstico digital, RGPD e IA)</a><br><br><a href="${FICHA_MP1707_UA5_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Marca profesional y bienestar digital)</a></div>
+        <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="${FICHA_MP1707_UA5_S2_F1}" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="${FICHA_MP1707_UA5_S2_F2}" download>📝 ➡️ Ficha 2 - Sesión 2</a></div>`;
     } else {
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual</b><br>Aquí va solo el manual de esta unidad.`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación</b><br>Aquí va solo la presentación de esta unidad.`;
