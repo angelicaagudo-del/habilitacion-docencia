@@ -125,7 +125,7 @@ const FICHA_MP1707_UA1_S1_F1 = "MP1707/MP1707-UA1-S1-Ficha1.docx";
 const FICHA_MP1707_UA1_S1_F2 = "MP1707/MP1707-UA1-S1-Ficha2.docx";
 const ANEXO1_MP1707_UA2 = "MP1707/MP1707-UA2-Anexo1-Guia-Metodologica.docx";
 const ANEXO2_MP1707_UA2 = "MP1707/MP1707-UA2-Anexo2-Guia-Marca-Personal-BAE.docx";
-const PRES_MP1707_UA2 = "https://drive.google.com/file/d/1l_UUZLPuBAeUWG2Hv9aAh96fMClItusq/view";
+const PRES_MP1707_UA2 = "https://drive.google.com/file/d/11_UUZLPuBAEUWG2HV9aAh96fMCltusq/view";
 const FICHA_MP1707_UA2_S1_F1 = "MP1707/MP1707-UA2-S1-Ficha1.docx";
 const FICHA_MP1707_UA2_S1_F2 = "MP1707/MP1707-UA2-S1-Ficha2.docx";
 const PRES_MP1707_UA3 = "https://drive.google.com/drive/folders/1JO8YZ7Ogd100oPyLfGADowH3emolNysW";
@@ -138,11 +138,14 @@ const ENTREVISTA_MP1707_UA3_S2 = "MP1707/MP1707-UA3-S2-Entrevista.docx";
 const PRES_MP1707_UA4 = "PEGAR_AQUI_ENLACE_DRIVE_PRESENTACION_UA4";
 const FICHA_MP1707_UA4_S1_F1 = "MP1707/MP1707-UA4-S1-Ficha1.docx";
 const FICHA_MP1707_UA4_S1_F2 = "MP1707/MP1707-UA4-S1-Ficha2.docx";
-const PRES_MP1707_UA5 = "https://drive.google.com/file/d/1eAUjeMQf5xULGQ440eZIUf3C14lFKOSr/view";
+const PRES_MP1707_UA5 = "https://drive.google.com/file/d/1QQeWPZ1klVd5oT7eTAe8nMZX804Uyb3P/view";
 const FICHA_MP1707_UA5_S1_F1 = "MP1707/MP1707-UA5-S1-Ficha1.docx";
 const FICHA_MP1707_UA5_S1_F2 = "MP1707/MP1707-UA5-S1-Ficha2.docx";
 const FICHA_MP1707_UA5_S2_F1 = "MP1707/MP1707-UA5-S2-Ficha1.docx";
 const FICHA_MP1707_UA5_S2_F2 = "MP1707/MP1707-UA5-S2-Ficha2.docx";
+const PRES_MP1707_UA6 = "https://drive.google.com/file/d/1IYd7BgGfET8-7GVq9XC_FiP95S4mwGrY/view";
+const FICHA_MP1707_UA6_S1_F1 = "MP1707/MP1707-UA6-S1-Ficha1.docx";
+const FICHA_MP1707_UA6_S1_F2 = "MP1707/MP1707-UA6-S1-Ficha2.docx";
 const CRONOGRAMA_IMG = "CRONOGRAMA-CURSO.jpeg";
 const ICONOS = ["📚","✏️","💻","🎯","🧑‍🏫","🌟","📖","🎨"];
 const MODULOS = [
@@ -349,6 +352,14 @@ function pintarModulo(){
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA5_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Diagnóstico digital, RGPD e IA)</a><br><br><a href="${FICHA_MP1707_UA5_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Marca profesional y bienestar digital)</a></div>
         <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="${FICHA_MP1707_UA5_S2_F1}" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="${FICHA_MP1707_UA5_S2_F2}" download>📝 ➡️ Ficha 2 - Sesión 2</a></div>`;
+    } else if(m.codigo==="MP1707" && idx===5){
+      manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
+      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 6</b><br><br><a href="${PRES_MP1707_UA6}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 6</a>`;
+      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 6</b><br>Pincha en la sesión 👇
+        <div class="subtabs">
+          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
+        </div>
+        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA6_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Investigación guiada: ODS e impactos)</a><br><br><a href="${FICHA_MP1707_UA6_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Proyecto ABP: Reto Sostenible)</a></div>`;
     } else {
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual</b><br>Aquí va solo el manual de esta unidad.`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación</b><br>Aquí va solo la presentación de esta unidad.`;
