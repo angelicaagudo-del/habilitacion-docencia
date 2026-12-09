@@ -146,6 +146,10 @@ const FICHA_MP1707_UA5_S2_F2 = "MP1707/MP1707-UA5-S2-Ficha2.docx";
 const PRES_MP1707_UA6 = "https://drive.google.com/file/d/1IYd7BgGfET8-7GVq9XC_FiP95S4mwGrY/view";
 const FICHA_MP1707_UA6_S1_F1 = "MP1707/MP1707-UA6-S1-Ficha1.docx";
 const FICHA_MP1707_UA6_S1_F2 = "MP1707/MP1707-UA6-S1-Ficha2.docx";
+const MANUAL_MP1783_UA1 = "MP1783/1783-UA1-Manual.pdf";
+const FICHA_MP1783_UA1_S1_F1 = "MP1783/MP1783-UA1-S1-Ficha1.docx";
+const FICHA_MP1783_UA1_S1_F2 = "MP1783/MP1783-UA1-S1-Ficha2.docx";
+const FICHA_MP1783_UA1_S1_F3 = "MP1783/MP1783-UA1-S1-Ficha3.docx";
 const CRONOGRAMA_IMG = "CRONOGRAMA-CURSO.jpeg";
 const ICONOS = ["📚","✏️","💻","🎯","🧑‍🏫","🌟","📖","🎨"];
 const MODULOS = [
@@ -360,6 +364,14 @@ function pintarModulo(){
           <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA6_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Investigación guiada: ODS e impactos)</a><br><br><a href="${FICHA_MP1707_UA6_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Proyecto ABP: Reto Sostenible)</a></div>`;
+    } else if(m.codigo==="MP1783" && idx===0){
+      manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 1</b><br><br><a href="${MANUAL_MP1783_UA1}" target="_blank">📘 ➡️ Pincha aquí para abrir el manual de la Unidad 1</a>`;
+      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 1</b><br>Aquí va solo la presentación de esta unidad.`;
+      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 1</b><br>Pincha en la sesión 👇
+        <div class="subtabs">
+          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
+        </div>
+        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1783_UA1_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Auditoría normativa y de calidad en FP)</a><br><br><a href="${FICHA_MP1783_UA1_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Esquema comparativo y simulador de calificación)</a><br><br><a href="${FICHA_MP1783_UA1_S1_F3}" download>📝 ➡️ Ficha 3 - Sesión 1 (Circuito documental de la evaluación)</a></div>`;
     } else {
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual</b><br>Aquí va solo el manual de esta unidad.`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación</b><br>Aquí va solo la presentación de esta unidad.`;
