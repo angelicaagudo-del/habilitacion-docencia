@@ -3,14 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SSC_C_017_5B - Habilitación para la Docencia</title>
+<title>SSC_C_017_58 - Habilitación para la Docencia</title>
 <style>
 :root{
   --navy:#0F2A44;
-  --navy-dark:#091a2b;
   --paper:#F7F3E9;
-  --paper-card:#FAF7F0;
-  --border:#ded8c8;
   --teal:#2A7B76;
   --mustard:#C9982E;
   --terracotta:#C8644B;
@@ -22,886 +19,180 @@
 body{
   font-family:'Segoe UI',Arial,sans-serif;
   margin:0;
-  background-color:var(--paper);
-  background-image:
-    radial-gradient(rgba(15,42,68,0.045) 1px, transparent 0),
-    radial-gradient(rgba(200,100,75,0.04) 1px, transparent 0),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' viewBox='0 0 360 360'%3E%3Cg fill='none' opacity='0.34'%3E%3Cpath d='M18 46C18 30 30 20 46 20C62 20 74 30 74 46H18Z' fill='%23F5E6BE' stroke='%23C9982E' stroke-width='2'/%3E%3Ccircle cx='52' cy='105' r='17' stroke='%237B5E8C' stroke-width='4.5' stroke-dasharray='5 4'/%3E%3Cpath d='M22 155L66 199M66 155L22 199' stroke='%2346637F' stroke-width='4.5' stroke-linecap='round'/%3E%3Crect x='295' y='34' width='46' height='30' rx='5' fill='%23D4DFEA' stroke='%2346637F' stroke-width='2'/%3E%3Ccircle cx='318' cy='105' r='16' fill='%23D5E7DC' stroke='%235C8D6E' stroke-width='2'/%3E%3Cpath d='M318 121V92M318 104C307 104 303 96 303 88M318 109C329 109 333 101 333 93' stroke='%235C8D6E' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='24' y='265' width='48' height='60' rx='6' fill='%23FAF7F0' stroke='%23C8644B' stroke-width='2'/%3E%3Cline x1='34' y1='283' x2='62' y2='283' stroke='%23C8644B' stroke-width='2'/%3E%3Cline x1='34' y1='298' x2='62' y2='298' stroke='%23C8644B' stroke-width='2'/%3E%3Ccircle cx='318' cy='295' r='18' fill='%23F4D4CB' stroke='%23C8644B' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
-  background-size:24px 24px, 24px 24px, 360px 360px;
-  background-position:0 0, 12px 12px, center top;
-  background-repeat:repeat, repeat, repeat;
-  color:var(--navy);
-  overflow-x:hidden;
-  min-height:100vh;
+  color:#1e2a32;
+  background-color:#F7F3E9;
+  background-image:url('fondo.jpg');
+  background-size:cover;
+  background-position:center top;
+  background-attachment:fixed;
+  background-repeat:no-repeat;
 }
-
-/* Cabecera azul oscuro sólido */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:rgba(247,243,233,0.72);
+  z-index:-1;
+}
+/* CABECERA */
 header{
-  position:relative;
-  z-index:2;
   background:var(--navy);
-  color:#ffffff;
-  border-bottom:4px solid var(--navy-dark);
-  box-shadow:0 4px 14px rgba(15,42,68,0.14);
-}
-.cabecera-inner{
-  max-width:960px;
-  margin:0 auto;
-  padding:14px 18px 18px;
-}
-.barra-superior-header{
+  color:#fff;
+  padding:14px 22px;
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:12px;
-  flex-wrap:wrap;
-  padding-bottom:10px;
-  border-bottom:1px solid rgba(255,255,255,0.14);
 }
-.marca-header{
-  display:flex;
-  align-items:center;
-  gap:10px;
-}
-.marca-header img{
-  width:42px;
-  height:42px;
+.logo-left{display:flex;align-items:center;gap:12px}
+.logo-img{
+  width:52px;height:52px;
   border-radius:50%;
   object-fit:cover;
-  border:2px solid rgba(255,255,255,0.75);
-  background:#ffffff;
+  background:#fff;
+  border:2px solid #fff;
 }
-.marca-titulo{
-  font-weight:700;
-  font-size:16px;
-  letter-spacing:0.3px;
-  color:#ffffff;
+header h1{font-size:18px;margin:0;line-height:1.2}
+header p{font-size:12px;margin:2px 0 0;opacity:.85}
+.menu a{color:#fff;text-decoration:none;margin-left:16px;font-size:14px}
+.menu span{margin-left:16px;font-size:14px}
+/* CONTENIDO */
+main{max-width:1100px;margin:0 auto;padding:24px 18px 40px}
+.breadcrumb{font-size:13px;color:#5a6b78;margin-bottom:6px}
+h2{color:var(--navy);margin:6px 0 4px;font-size:26px}
+.subtitle{color:#5a6b78;margin:0 0 22px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
 }
-.cabecera-banner{
-  margin-top:14px;
-  text-align:center;
-}
-.cabecera-banner img{
-  width:100%;
-  max-height:220px;
-  object-fit:contain;
-  border-radius:14px;
-  display:block;
-  margin:0 auto;
-  background:rgba(255,255,255,0.08);
-  padding:6px;
-  border:1px solid rgba(255,255,255,0.14);
-}
-.cabecera-texto{
-  max-width:900px;
-  margin:12px auto 0;
-  text-align:center;
-}
-.cabecera-texto h1{
-  margin:0;
-  font-size:23px;
-  color:#ffffff;
-  font-weight:700;
-}
-.cabecera-texto p{
-  margin:6px 0 0;
-  color:#e2e8f0;
-  font-size:14px;
-  line-height:1.45;
-}
-
-main{
-  position:relative;
-  z-index:1;
-  max-width:960px;
-  margin:auto;
-  padding:18px 16px 28px;
-}
-
-.boton-volver{
-  display:inline-block;
-  background:var(--paper-card);
-  color:var(--navy);
-  padding:9px 16px;
-  border-radius:12px;
-  font-weight:700;
-  text-decoration:none;
-  margin-bottom:14px;
-  border:1px solid var(--border);
-  box-shadow:0 2px 6px rgba(15,42,68,0.06);
-}
-.boton-volver:hover{border-color:var(--teal);color:var(--teal)}
-
-.modulo-titulo{
-  background:var(--paper-card);
-  border-radius:16px;
-  padding:16px 18px;
-  margin-bottom:16px;
-  border:1px solid var(--border);
-  box-shadow:0 4px 12px rgba(15,42,68,0.06);
-  border-left:7px solid var(--teal);
-}
-.modulo-titulo h2{margin:0;color:var(--teal);font-size:20px}
-.modulo-titulo p{margin:6px 0 0;color:#475569;font-size:14px}
-
-.manual-modulo{
-  background:var(--paper-card);
-  border-radius:16px;
-  padding:16px 18px;
-  margin-bottom:16px;
-  border:1px solid var(--border);
-  box-shadow:0 4px 12px rgba(15,42,68,0.06);
-  border-left:7px solid var(--slate);
-}
-.manual-modulo h3{margin:0 0 6px;color:var(--navy);font-size:17px}
-.manual-modulo p{margin:0 0 10px;color:#475569;font-size:14px}
-.manual-modulo a{
-  display:inline-block;
-  background:var(--navy);
-  color:white;
-  padding:9px 16px;
-  border-radius:12px;
-  text-decoration:none;
-  font-weight:700;
-}
-
-.barra-superior{
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-  margin-bottom:16px;
-}
-.pestana-cronograma{
-  display:inline-flex;
-  align-items:center;
-  gap:8px;
-  background:var(--paper-card);
-  color:var(--navy);
-  border:1.5px solid var(--border);
-  padding:10px 18px;
-  border-radius:12px;
-  font-weight:700;
-  font-size:14px;
-  cursor:pointer;
-  box-shadow:0 3px 10px rgba(15,42,68,0.06);
-}
-.pestana-cronograma:hover{border-color:var(--teal);color:var(--teal)}
-.pestana-cronograma.active{background:var(--navy);color:#ffffff;border-color:var(--navy)}
-
-.panel-cronograma{
-  display:none;
-  background:var(--paper-card);
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.card{
+  background:rgba(255,255,255,0.92);
+  border:1px solid #ded8c8;
   border-radius:16px;
   padding:18px;
-  margin-bottom:18px;
-  border:1px solid var(--border);
-  box-shadow:0 4px 12px rgba(15,42,68,0.06);
-  border-left:7px solid var(--teal);
   text-align:center;
+  box-shadow:0 2px 10px rgba(0,0,0,0.06);
 }
-.panel-cronograma.active{display:block}
-.panel-cronograma h2{margin:0 0 12px;color:var(--teal);font-size:20px}
-.panel-cronograma img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--border);margin-top:8px}
-.panel-cronograma a.btn-descarga{
-  display:inline-block;
-  background:var(--teal);
-  color:white;
-  padding:10px 16px;
-  border-radius:12px;
-  text-decoration:none;
-  font-weight:700;
-  margin-top:12px;
-}
-
-/* Rejilla de módulos */
-.rejilla-modulos{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-  gap:16px;
-}
-.tarjeta{
-  background:var(--paper-card);
-  border-radius:16px;
-  padding:20px 16px 14px;
-  box-shadow:0 4px 12px rgba(15,42,68,0.06);
-  cursor:pointer;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  text-align:center;
-  justify-content:space-between;
-  min-height:230px;
-  border:1px solid var(--border);
-  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease;
-  position:relative;
-  overflow:hidden;
-}
-.tarjeta:hover{
-  transform:translateY(-3px);
-  border-color:var(--teal);
-  box-shadow:0 8px 18px rgba(15,42,68,0.1);
-}
-
-/* Mancha orgánica + pictograma central */
-.mancha-wrap{
-  position:relative;
-  width:92px;
-  height:76px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  margin-bottom:10px;
-}
-.mancha-svg{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  z-index:0;
-}
-.icono-principal{
-  position:relative;
-  z-index:1;
-  font-size:34px;
-  line-height:1;
-}
-
-/* Colores temáticos por módulo */
-.mod-teal{--accent:#2A7B76;--mancha:#CFE8E5}
-.mod-mustard{--accent:#C9982E;--mancha:#F5E6BE}
-.mod-terracotta{--accent:#C8644B;--mancha:#F4D4CB}
-.mod-sage{--accent:#5C8D6E;--mancha:#D5E7DC}
-.mod-slate{--accent:#46637F;--mancha:#D4DFEA}
-.mod-plum{--accent:#7B5E8C;--mancha:#E3D7EC}
-
-.tarjeta-texto{width:100%}
-.tarjeta-codigo{
-  font-weight:800;
-  font-size:15px;
-  color:var(--navy);
-  letter-spacing:0.2px;
-}
-.tarjeta h3{
-  margin:3px 0 0;
-  color:var(--navy);
-  font-size:15px;
-  font-weight:600;
-  line-height:1.35;
-}
-.tarjeta p{
-  margin:6px 0 0;
-  color:#52606d;
-  font-size:12.5px;
-  line-height:1.35;
-}
-.tarjeta-pie{
-  margin-top:12px;
-  width:100%;
-  font-weight:700;
-  color:var(--accent, var(--teal));
-  font-size:12.5px;
-  padding-top:8px;
-  border-top:4px solid var(--accent, var(--teal));
-  border-radius:2px;
-}
-
-/* Unidades de aprendizaje */
-.ua{
-  background:var(--paper-card);
-  border-radius:16px;
-  padding:16px;
-  margin-bottom:12px;
-  border:1px solid var(--border);
-  box-shadow:0 4px 12px rgba(15,42,68,0.06);
-  cursor:pointer;
-  display:flex;
-  gap:14px;
-  align-items:flex-start;
-}
-.ua:hover{border-color:var(--teal)}
-.ua-icono{font-size:36px}
-.ua-texto{flex:1}
-.ua h3{margin:0;color:var(--navy);font-size:17px}
-.ua p{margin:6px 0 12px;color:#475569;font-size:14px}
-.ua-body{display:none;border-top:1px solid var(--border);padding-top:12px}
-.ua-body.open{display:block}
-
-.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-.tabs button{
-  border:1px solid var(--border);
-  background:#ece6d8;
-  color:var(--navy);
-  padding:8px 12px;
-  border-radius:10px;
-  cursor:pointer;
-  font-weight:700;
-  font-size:13px;
-}
-.tabs button.active{background:var(--navy);color:#ffffff;border-color:var(--navy)}
-.tabs button.alumno{background:#e2efe7;color:#1e4d32;border-color:#c2dccb}
-.tabs button.alumno.active{background:#2d6a47;color:#ffffff;border-color:#2d6a47}
-
-.subtabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
-.subtabs button{
-  border:1px solid #e5c9b8;
-  background:#f8e8de;
-  color:#8a3b26;
-  padding:7px 12px;
-  border-radius:10px;
-  cursor:pointer;
-  font-weight:700;
-  font-size:13px;
-}
-.subtabs button.active{background:var(--terracotta);color:#ffffff;border-color:var(--terracotta)}
-
-.panel{
-  display:none;
-  background:#ffffff;
-  border-radius:12px;
-  padding:14px;
-  font-size:14px;
-  line-height:1.5;
-  border:1px solid var(--border);
-}
-.panel.active{display:block}
-.subpanel{
-  display:none;
-  background:var(--paper-card);
-  border-radius:12px;
-  padding:12px;
-  margin-top:8px;
-  border:1px solid var(--border);
-}
-.subpanel.active{display:block}
-.panel a, .subpanel a{
-  display:inline-block;
-  background:var(--navy);
-  color:#ffffff;
-  padding:9px 15px;
-  border-radius:10px;
-  text-decoration:none;
-  font-weight:700;
-  margin-top:8px;
-}
-.panel a:hover, .subpanel a:hover{background:var(--teal)}
-.icono-grande{font-size:34px}
-
-footer{
-  position:relative;
-  z-index:1;
-  text-align:center;
-  padding:20px 16px;
-  color:var(--navy);
-  font-size:13px;
-  font-weight:700;
-  border-top:1px solid var(--border);
-  background:var(--paper-card);
-}
-
-#pantalla-codigo{
-  position:fixed;
-  top:0;left:0;width:100%;height:100%;
-  background:var(--navy);
+.icon{
+  width:110px;height:110px;
+  border-radius:50%;
+  margin:0 auto 12px;
   display:flex;align-items:center;justify-content:center;
-  z-index:9999;padding:20px;
+  font-size:46px;
 }
-#caja-codigo{
-  background:var(--paper-card);
-  border-radius:20px;
-  padding:28px 22px;
-  max-width:380px;width:100%;
-  text-align:center;
-  box-shadow:0 12px 32px rgba(0,0,0,.35);
-  border:1px solid var(--border);
+.teal .icon{background:#D9EDEA}
+.mustard .icon{background:#F3E6BE}
+.terracotta .icon{background:#F3D8CF}
+.sage .icon{background:#DCE8DF}
+.slate .icon{background:#DCE3EA}
+.plum .icon{background:#E5DDEB}
+.card h3{margin:4px 0;font-size:17px;color:var(--navy)}
+.card p{font-size:13px;color:#5a6b78;margin:4px 0 12px}
+.progress{height:8px;background:#eee;border-radius:10px;overflow:hidden}
+.progress div{height:100%}
+.teal .progress div{background:var(--teal);width:25%}
+.mustard .progress div{background:var(--mustard);width:0%}
+.terracotta .progress div{background:var(--terracotta);width:40%}
+.sage .progress div{background:var(--sage);width:10%}
+.slate .progress div{background:var(--slate);width:0%}
+.plum .progress div{background:var(--plum);width:0%}
+.status{font-size:12px;color:#5a6b78;margin-top:8px}
+.btn{
+  display:inline-block;margin-top:12px;
+  background:var(--navy);color:#fff;
+  padding:8px 18px;border-radius:20px;
+  text-decoration:none;font-size:14px;
 }
-#caja-codigo h2{color:var(--navy);margin:0 0 8px;font-size:22px}
-#caja-codigo p{color:#475569;font-size:14px;margin:0 0 16px;line-height:1.5}
-#caja-codigo input{
-  width:100%;padding:14px;
-  border:2px solid var(--border);
-  border-radius:12px;font-size:18px;
-  text-align:center;font-weight:700;
-  letter-spacing:1px;margin-bottom:12px;
-  outline:none;background:#ffffff;color:var(--navy);
+footer{
+  text-align:center;font-size:12px;color:#5a6b78;
+  padding:16px;border-top:1px solid #ded8c8;
+  background:rgba(255,255,255,0.85);
 }
-#caja-codigo button{
-  width:100%;background:var(--navy);color:white;border:0;
-  padding:14px;border-radius:12px;font-size:16px;
-  font-weight:700;cursor:pointer;
-}
-#caja-codigo button:hover{background:var(--teal)}
-#mensaje-error{color:#b91c1c;font-weight:700;font-size:14px;margin-top:10px;display:none}
 </style>
 </head>
 <body>
-<div id="pantalla-codigo">
-  <div id="caja-codigo">
-    <div style="font-size:48px">🔒🎓</div>
-    <h2>SSC_C_017_5B</h2>
-    <p>👩‍🏫 Habilitación para la Docencia<br>Escribe el código de acceso para entrar</p>
-    <input type="text" id="input-codigo" placeholder="Escribe el código" autocomplete="off">
-    <button type="button" id="btn-entrar" onclick="comprobarCodigo()">➡️ Entrar</button>
-    <div id="mensaje-error">❌ Código incorrecto, inténtalo otra vez</div>
-    <p style="font-size:12px;color:#64748b;margin-top:16px">Si no tienes el código, pídeselo a tu profesora Angélica</p>
-  </div>
-</div>
 
 <header>
-  <div class="cabecera-inner">
-    <div class="barra-superior-header">
-      <div class="marca-header">
-        <img src="Gemini_Generated_Image_l33szil33szil33s.jpeg" alt="Miniatura SSC_C_017_5B">
-        <span class="marca-titulo">SSC_C_017_5B - Habilitación para la Docencia</span>
-      </div>
+  <div class="logo-left">
+    <img class="logo-img" src="fondo.jpg" alt="Logo curso">
+    <div>
+      <h1>FP Virtual</h1>
+      <p>SSC_C_017_58 - Habilitación para la Docencia</p>
     </div>
-    <div class="cabecera-banner">
-      <img src="Gemini_Generated_Image_l33szil33szil33s.jpeg" alt="Ilustración de cabecera SSC_C_017_5B">
-    </div>
-    <div class="cabecera-texto">
-      <h1>🎓 SSC_C_017_5B - Habilitación para la Docencia</h1>
-      <p>📚 Grados A, B y C - 510 h - 👩‍🏫 Angélica Agudo Polo<br>👆 Pincha en un módulo para entrar</p>
-    </div>
+  </div>
+  <div class="menu">
+    <a href="#">Ayuda</a>
+    <span>María López</span>
+    <a href="#">Salir</a>
   </div>
 </header>
 
-<main id="contenido"></main>
-<footer>Plataforma de Formación Profesional</footer>
+<main>
+  <div class="breadcrumb">Inicio / Mis cursos / SSC_C_017_58 - Habilitación para la Docencia</div>
+  <h2>Módulos del curso</h2>
+  <p class="subtitle">Selecciona un módulo para continuar con tu formación</p>
 
-<script>
-const CODIGO_CORRECTO = "SSC2026";
-const ALUMNOS = [
-  {nombre:"MARÍA", link:"https://drive.google.com/drive/folders/1xa46sfFhwnGt_tllEXhsVBMj2a_kkpOR"},
-  {nombre:"LOURDES", link:"https://drive.google.com/drive/folders/1ggZLHk0mtrAbtAVf5TmcSoeOFWOBZ4m3"},
-  {nombre:"OSCAR", link:"https://drive.google.com/drive/folders/1pSbapQEEavLUEtSd4YVCTpU3d4Kf58CG"},
-  {nombre:"PIEDAD", link:"https://drive.google.com/drive/folders/1z1SGKPyVBsJjxKlgbx_VfYx9lLopn9FP"},
-  {nombre:"JONATHAN", link:"https://drive.google.com/drive/folders/1t2pjr-1fQ8uF23ydvLpchBhrov_I3ygU"},
-  {nombre:"ISABEL", link:"https://drive.google.com/drive/folders/15FWl7vKaO9lmm3NH1kWU87NhLLGzSzD8"},
-  {nombre:"SERGIO", link:"https://drive.google.com/drive/folders/1y0YpK-p72tt9UermKqocSpO5KltSUXzX"},
-  {nombre:"NURIA", link:"https://drive.google.com/drive/folders/12PXrhu_9yzha9iRV92QUGMyjqYL069zf"},
-  {nombre:"JUAN LUIS", link:"https://drive.google.com/drive/folders/1ImQ6MedD1yWLyQia_2SMwzYa9tJjxnIL"},
-  {nombre:"INMA", link:"https://drive.google.com/drive/folders/1F_RYNpWeUSCrLr-vmkQfdPBpPDqi4IO7"},
-  {nombre:"RUBÉN", link:"https://drive.google.com/drive/folders/1Ma_JIKI1CfUrFgqoc3vtC_XI8G1NzFES"}
-];
-const MANUAL_MP1706_UA1 = "UA1-Manual.pdf";
-const PRES_MP1706_UA1 = "UA1-Presentacion.pdf";
-const ANEXO1_UA1 = "UA1-Anexo1.pdf";
-const ANEXO2_UA1 = "UA1-Anexo2.pdf";
-const MANUAL_MP1706_UA2 = "UA2-Manual.pdf";
-const PRES_MP1706_UA2 = "MP1706-UA2-Presentacion.pdf";
-const PRES_MP1706_UA4 = "https://drive.google.com/file/d/1ZVMgzLFrTcD3nBGtBDk3c_GL5cVplXmf/view?usp=sharing";
-const FICHA_MP1706_UA4_S3_F1 = "MP1706-UA4-S3-Ficha1.docx";
-const PRES_MP1706_UA5 = "https://drive.google.com/file/d/1vrrwgqZ57uadpXJfTLbMMTsCA9toib7G/view?usp=sharing";
-const FICHA_MP1706_UA5_S1_F1 = "MP1706-UA5-S1-Ficha1.docx";
-const FICHA_MP1706_UA5_S1_F2 = "MP1706-UA5-S1-Ficha2.docx";
-const MANUAL_MP1707 = "MP1707/MP1707-Manual.pdf";
-const PRES_MP1707_UA1 = "https://drive.google.com/file/d/1r7itOI1-TIz5ziBsW1iL8rzvYvYUNp6Q/view?usp=sharing";
-const FICHA_MP1707_UA1_S1_F1 = "MP1707/MP1707-UA1-S1-Ficha1.docx";
-const FICHA_MP1707_UA1_S1_F2 = "MP1707/MP1707-UA1-S1-Ficha2.docx";
-const ANEXO1_MP1707_UA2 = "MP1707/MP1707-UA2-Anexo1-Guia-Metodologica.docx";
-const ANEXO2_MP1707_UA2 = "MP1707/MP1707-UA2-Anexo2-Guia-Marca-Personal-BAE.docx";
-const PRES_MP1707_UA2 = "https://drive.google.com/file/d/11_UUZLPuBAEUWG2HV9aAh96fMCltusq/view";
-const FICHA_MP1707_UA2_S1_F1 = "MP1707/MP1707-UA2-S1-Ficha1.docx";
-const FICHA_MP1707_UA2_S1_F2 = "MP1707/MP1707-UA2-S1-Ficha2.docx";
-const PRES_MP1707_UA3 = "https://drive.google.com/drive/folders/1JO8YZ7Ogd100oPyLfGADowH3emolNysW";
-const FICHA_MP1707_UA3_S1_F1 = "MP1707/MP1707-UA3-S1-Ficha1.docx";
-const FICHA_MP1707_UA3_S1_F2 = "MP1707/MP1707-UA3-S1-Ficha2.docx";
-const ENTREVISTA_MP1707_UA3_S1 = "MP1707/MP1707-UA3-S1-Entrevista.docx";
-const FICHA_MP1707_UA3_S2_F1 = "MP1707/MP1707-UA3-S2-Ficha1.docx";
-const FICHA_MP1707_UA3_S2_F2 = "MP1707/MP1707-UA3-S2-Ficha2.docx";
-const ENTREVISTA_MP1707_UA3_S2 = "MP1707/MP1707-UA3-S2-Entrevista.docx";
-const PRES_MP1707_UA4 = "PEGAR_AQUI_ENLACE_DRIVE_PRESENTACION_UA4";
-const FICHA_MP1707_UA4_S1_F1 = "MP1707/MP1707-UA4-S1-Ficha1.docx";
-const FICHA_MP1707_UA4_S1_F2 = "MP1707/MP1707-UA4-S1-Ficha2.docx";
-const PRES_MP1707_UA5 = "https://drive.google.com/file/d/1QQeWPZ1klVd5oT7eTAe8nMZX804Uyb3P/view";
-const FICHA_MP1707_UA5_S1_F1 = "MP1707/MP1707-UA5-S1-Ficha1.docx";
-const FICHA_MP1707_UA5_S1_F2 = "MP1707/MP1707-UA5-S1-Ficha2.docx";
-const FICHA_MP1707_UA5_S2_F1 = "MP1707/MP1707-UA5-S2-Ficha1.docx";
-const FICHA_MP1707_UA5_S2_F2 = "MP1707/MP1707-UA5-S2-Ficha2.docx";
-const PRES_MP1707_UA6 = "https://drive.google.com/file/d/1IYd7BgGfET8-7GVq9XC_FiP95S4mwGrY/view";
-const FICHA_MP1707_UA6_S1_F1 = "MP1707/MP1707-UA6-S1-Ficha1.docx";
-const FICHA_MP1707_UA6_S1_F2 = "MP1707/MP1707-UA6-S1-Ficha2.docx";
-const MANUAL_MP1783_UA1 = "MP1783/1783-UA1-Manual.pdf";
-const PRES_MP1783_UA1 = "MP1783/MP1783-UA1-Presentacion.pdf";
-const FICHA_MP1783_UA1_S1_F1 = "MP1783/MP1783-UA1-S1-Ficha1.docx";
-const FICHA_MP1783_UA1_S1_F2 = "MP1783/MP1783-UA1-S1-Ficha2.docx";
-const FICHA_MP1783_UA1_S1_F3 = "MP1783/MP1783-UA1-S1-Ficha3.docx";
-const FICHA_MP1783_UA1_S2_F1 = "MP1783/MP1783-UA1-S2-Ficha1.docx";
-const FICHA_MP1783_UA1_S2_F2 = "MP1783/MP1783-UA1-S2-Ficha2.docx";
-const FICHA_MP1783_UA1_S2_F3 = "MP1783/MP1783-UA1-S2-Ficha3.docx";
-const CUEST_EVAL_MP1783_UA1 = "https://forms.gle/f3DtF45CaZze78iT7";
-const CUEST_AUTO_MP1783_UA1 = "https://forms.gle/jPgEH1jhp6seHaZm8";
-const MANUAL_MP1783_UA2 = "MP1783/MP1783-UA2-Manual.pdf";
-const PRES_MP1783_UA2 = "MP1783/MP1783-UA2-Presentacion.pdf";
-const FICHA_MP1783_UA2_S1_F1 = "MP1783/MP1783-UA2-S1-Ficha1.docx";
-const FICHA_MP1783_UA2_S1_F2 = "MP1783/MP1783-UA2-S1-Ficha2.docx";
-const FICHA_MP1783_UA2_S1_F3 = "MP1783/MP1783-UA2-S1-Ficha3.docx";
-const CUEST_EVAL_MP1783_UA2 = "https://forms.gle/7GP1hs78iZbv2yGv9";
-const CUEST_AUTO_MP1783_UA2 = "https://forms.gle/3xU9x7Uam43C1xDe7";
-const CRONOGRAMA_IMG = "CRONOGRAMA-CURSO.jpeg";
-const ICONOS = ["📚","✏️","💻","🎯","🧑‍🏫","🌟","📖","🎨"];
-const ESTILOS_MOD = [
-  {clase:"mod-teal", fill:"#CFE8E5", stroke:"#2A7B76"},
-  {clase:"mod-mustard", fill:"#F5E6BE", stroke:"#C9982E"},
-  {clase:"mod-terracotta", fill:"#F4D4CB", stroke:"#C8644B"},
-  {clase:"mod-sage", fill:"#D5E7DC", stroke:"#5C8D6E"},
-  {clase:"mod-slate", fill:"#D4DFEA", stroke:"#46637F"},
-  {clase:"mod-plum", fill:"#E3D7EC", stroke:"#7B5E8C"}
-];
-const MODULOS = [
-{codigo:"MP1705", nombre:"Programación Didáctica de los grados A, B y C", icono:"📘", color:"c1", desc:"📝 Aprende a programar tus clases - 5 unidades", uas:[
-["El Sistema de Formación Profesional y su marco normativo","📜 Introducción al sistema y su normativa."],
-["Organización curricular de los grados A, B y C","🗂️ Cómo se organizan los grados A, B y C."],
-["Coordinación docente y organización de la acción formativa","🤝 Coordinación y organización de la formación."],
-["Diseño de la programación didáctica","✍️ Cómo diseñar tu programación."],
-["Temporalización y planificación de la acción formativa","🗓️ Temporalizar y planificar la formación."]]},
-{codigo:"MP1706", nombre:"Gestión de materiales, medios y recursos didácticos", icono:"🧰", color:"c2", desc:"✂️ Crea y elige tus materiales - 5 unidades", uas:[
-["Introducción a los materiales didácticos","📦 Concepto, tipos y criterios de selección."],
-["Elaboración y adaptación de materiales","✂️ Elaboración, adaptación y uso de medios."],
-["Medios y recursos tecnológicos","💻 Recursos TIC, audiovisuales y digitales para el aula."],
-["Utilización de materiales, medios técnicos y recursos audiovisuales","🎬 Uso práctico en el aula."],
-["Evaluación de materiales, medios y recursos didácticos","✅ Cómo evaluar si el material funciona."]]},
-{codigo:"MP1707", nombre:"Orientación profesional", icono:"🧭", color:"c3", desc:"💼 Ayuda a buscar empleo - 6 unidades", manualGeneral:MANUAL_MP1707, uas:[
-["El Sistema de Formación Profesional y las oportunidades de desarrollo profesional","🌱 Oportunidades del sistema."],
-["El mercado laboral y las oportunidades de empleo","💼 Conoce el mercado laboral."],
-["Herramientas para la búsqueda activa de empleo","🔍 Herramientas para buscar empleo."],
-["Diseño del itinerario profesional y desarrollo de la empleabilidad","🛤️ Diseña tu itinerario."],
-["Competencias digitales aplicadas a la búsqueda de empleo y la orientación profesional","❤️ Igualdad e inclusión."],
-["Sostenibilidad y retos ambientales y sociales en el entorno profesional","🌍 Sostenibilidad en lo profesional."]]},
-{codigo:"MP1783", nombre:"Evaluación del proceso de enseñanza-aprendizaje", icono:"📊", color:"c4", desc:"⭐ Cómo evaluar y calificar - 7 unidades", uas:[
-["Normativa y características de la evaluación en los grados A, B y C","📏 Normativa de evaluación."],
-["Planificación del proceso de evaluación","🗓️ Cómo planificar la evaluación."],
-["Técnicas e instrumentos de evaluación","🧪 Técnicas e instrumentos."],
-["Diseño y elaboración de instrumentos de evaluación","✏️ Diseña tus instrumentos."],
-["Evaluación y calificación de los aprendizajes","⭐ Evaluar y calificar."],
-["Evaluación de la calidad del proceso de enseñanza-aprendizaje","🏆 Calidad del proceso."],
-["Análisis de resultados y mejora del proceso de enseñanza-aprendizaje","📈 Mejora con los resultados."]]},
-{codigo:"MP1784", nombre:"Procesos para impartir acciones formativas", icono:"👩‍🏫", color:"c5", desc:"💬 Cómo dar clase y comunicar - 6 unidades", uas:[
-["Desarrollo de estrategias facilitadoras del proceso de aprendizaje","💡 Estrategias que facilitan aprender."],
-["Cohesión y participación activa del alumnado","🤗 Cohesión y participación."],
-["Técnicas de comunicación en las acciones formativas","💬 Comunicar en el aula."],
-["Estrategias metodológicas para la impartición de acciones formativas","🎯 Metodologías para impartir."],
-["Aspectos psicopedagógicos del aprendizaje","🧠 Cómo aprendemos."],
-["Atención personalizada y seguimiento del aprendizaje","👀 Seguimiento personalizado."]]},
-{codigo:"MP1785", nombre:"Acción tutorial", icono:"🤝", color:"c6", desc:"❤️ Acompaña a tu alumnado - 6 unidades", uas:[
-["Condiciones y requisitos iniciales de las acciones formativas","📋 Requisitos iniciales."],
-["La función tutorial en el proceso de enseñanza-aprendizaje","🧑‍🏫 Qué es la tutoría."],
-["Técnicas y herramientas de tutorización y seguimiento","🧰 Herramientas de tutoría."],
-["Estrategias didácticas y comunicación para la participación","💬 Participación y comunicación."],
-["Acción tutorial y formación dual en la empresa","🏢 Tutoría en la empresa."],
-["Requisitos de superación, evaluación y valoración del progreso","✅ Superación y progreso."]]},
-{codigo:"MP1786", nombre:"Competencia digital para la práctica docente", icono:"💻", color:"c7", desc:"🖥️ Tecnología para dar clase - 3 unidades", uas:[
-["Comunicación, colaboración, búsqueda y gestión de información y contenidos digitales","🔎 Buscar y gestionar información digital."],
-["Tecnologías digitales aplicadas a la enseñanza, el aprendizaje y la evaluación","🖥️ Tecnología en el aula y en la evaluación."],
-["Accesibilidad, inclusión, alfabetización mediática, seguridad y bienestar digital","🔒 Accesibilidad y seguridad digital."]]},
-{codigo:"PRACTICAS", nombre:"Prácticas / Formación en Empresa", icono:"🏢", color:"c8", desc:"🏭 Prácticas en empresa - 2 unidades", uas:[
-["Información general de prácticas","ℹ️ Información general."],
-["Documentación y seguimiento","📂 Documentación y seguimiento."]]}
-];
-let moduloActivo = -1;
+  <div class="grid">
+    <div class="card teal">
+      <div class="icon">🧭</div>
+      <h3>MP1107 - Orientación profesional</h3>
+      <p>En curso • 25%</p>
+      <div class="progress"><div></div></div>
+      <div class="status">En curso</div>
+      <a class="btn" href="#">Acceder</a>
+    </div>
 
-function alternarCronograma(){
-  const btn = document.getElementById("btn-cronograma");
-  const panel = document.getElementById("panel-cronograma");
-  if(btn && panel){
-    btn.classList.toggle("active");
-    panel.classList.toggle("active");
-  }
-}
+    <div class="card mustard">
+      <div class="icon">✅</div>
+      <h3>MP1106 - Evaluación</h3>
+      <p>Pendiente • 0%</p>
+      <div class="progress"><div></div></div>
+      <div class="status">Pendiente</div>
+      <a class="btn" href="#">Acceder</a>
+    </div>
 
-function pintarInicio(){
-  const contenido = document.getElementById("contenido");
-  if(!contenido) return;
-  let html = `<div class="barra-superior">
-    <button type="button" class="pestana-cronograma" id="btn-cronograma" onclick="alternarCronograma()">🗓️ Cronograma</button>
+    <div class="card terracotta">
+      <div class="icon">📖</div>
+      <h3>MP1105 - Didáctica</h3>
+      <p>En curso • 40%</p>
+      <div class="progress"><div></div></div>
+      <div class="status">En curso</div>
+      <a class="btn" href="#">Acceder</a>
+    </div>
+
+    <div class="card sage">
+      <div class="icon">💬</div>
+      <h3>MP1108 - Tutoría</h3>
+      <p>En curso • 10%</p>
+      <div class="progress"><div></div></div>
+      <div class="status">En curso</div>
+      <a class="btn" href="#">Acceder</a>
+    </div>
+
+    <div class="card slate">
+      <div class="icon">💻</div>
+      <h3>MP1109 - Competencia digital</h3>
+      <p>Pendiente • 0%</p>
+      <div class="progress"><div></div></div>
+      <div class="status">Pendiente</div>
+      <a class="btn" href="#">Acceder</a>
+    </div>
+
+    <div class="card plum">
+      <div class="icon">💼</div>
+      <h3>PRÁCTICAS</h3>
+      <p>Pendiente • 0%</p>
+      <div class="progress"><div></div></div>
+      <div class="status">Pendiente</div>
+      <a class="btn" href="#">Acceder</a>
+    </div>
   </div>
-  <div class="panel-cronograma" id="panel-cronograma">
-    <h2>🗓️ Cronograma del Curso</h2>
-    <img src="${CRONOGRAMA_IMG}" alt="Cronograma del curso"><br>
-    <a class="btn-descarga" href="${CRONOGRAMA_IMG}" download="${CRONOGRAMA_IMG}">⬇️ Descargar cronograma</a>
-  </div>
-  <div class="rejilla-modulos">`;
-  MODULOS.forEach((m,i)=>{
-    const est = ESTILOS_MOD[i % ESTILOS_MOD.length];
-    html += `<div class="tarjeta ${est.clase}" onclick="moduloActivo=${i};pintarModulo();">
-      <div class="mancha-wrap">
-        <svg class="mancha-svg" viewBox="0 0 110 86" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M22 18C38 6 76 7 90 24C103 40 94 70 72 76C48 82 14 73 10 51C7 35 10 27 22 18Z" fill="${est.fill}" stroke="${est.stroke}" stroke-width="1.8"/>
-          <circle cx="88" cy="18" r="2.2" fill="${est.stroke}"/>
-          <circle cx="95" cy="25" r="1.8" fill="${est.stroke}"/>
-          <circle cx="84" cy="27" r="1.5" fill="${est.stroke}"/>
-          <circle cx="19" cy="67" r="2" fill="${est.stroke}"/>
-          <circle cx="26" cy="72" r="1.6" fill="${est.stroke}"/>
-        </svg>
-        <div class="icono-principal">${m.icono}</div>
-      </div>
-      <div class="tarjeta-texto">
-        <div class="tarjeta-codigo">${m.codigo}</div>
-        <h3>${m.nombre}</h3>
-        <p>${m.desc}</p>
-      </div>
-      <div class="tarjeta-pie">Entrar ➡️</div>
-    </div>`;
-  });
-  html += `</div>`;
-  contenido.innerHTML = html;
-  window.scrollTo(0,0);
-}
+</main>
 
-function pintarModulo(){
-  const contenido = document.getElementById("contenido");
-  const m = MODULOS[moduloActivo];
-  if(!contenido || !m) return;
-  let html = `<a class="boton-volver" href="#" onclick="pintarInicio();return false;">⬅️ Volver a todos los módulos</a><div class="modulo-titulo"><h2>${m.icono} ${m.codigo} - ${m.nombre}</h2><p>📁 ${m.uas.length} unidades - Pulsa en cada unidad para abrirla 👇</p></div>`;
-  if(m.manualGeneral){
-    html += `<div class="manual-modulo">
-      <h3>📘 Manual general del módulo (${m.codigo})</h3>
-      <p>Manual didáctico completo aplicable a todas las unidades del módulo.</p>
-      <a href="${m.manualGeneral}" target="_blank">📘 ➡️ Abrir manual de ${m.codigo}</a>
-    </div>`;
-  }
-  m.uas.forEach((ua, idx)=>{
-    let id = m.codigo + "-" + idx;
-    let icono = ICONOS[idx % ICONOS.length];
-    let manualHTML = "";
-    let presHTML = "";
-    let fichasHTML = "";
-    let cuestHTML = "";
-    if(m.codigo==="MP1706" && idx===0){
-      manualHTML = `<div class="icono-grande">📘📚</div><b>Manual - Unidad 1</b><br><br><a href="${MANUAL_MP1706_UA1}" target="_blank">📘 ➡️ Pincha aquí para abrir el manual</a><br><br><a href="${ANEXO1_UA1}" target="_blank">📄 ➡️ Pincha aquí para abrir el Anexo 1</a><br><br><a href="${ANEXO2_UA1}" target="_blank">📄 ➡️ Pincha aquí para abrir el Anexo 2</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 1</b><br><br><a href="${PRES_MP1706_UA1}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 1</b><br>Pincha en cada sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-          <button type="button" onclick="mostrarSesion(event,'${id}','s2')">📄 Sesión 2</button>
-          <button type="button" onclick="mostrarSesion(event,'${id}','s3')">📄 Sesión 3</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="UA1-S1-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="UA1-S1-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 1</a></div>
-        <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="UA1-S2-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="UA1-S2-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 2</a></div>
-        <div class="subpanel" id="${id}-s3"><b>📄 Sesión 3</b><br><br><a href="UA1-S3-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 3</a><br><br><a href="UA1-S3-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 3</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 1</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    } else if(m.codigo==="MP1706" && idx===1){
-      manualHTML = `<div class="icono-grande">📘📚</div><b>Manual - Unidad 2</b><br><br><a href="${MANUAL_MP1706_UA2}" target="_blank">📘 ➡️ Pincha aquí para abrir el manual</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 2</b><br><br><a href="${PRES_MP1706_UA2}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 2</b><br>Pincha en cada sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-          <button type="button" onclick="mostrarSesion(event,'${id}','s2')">📄 Sesión 2</button>
-          <button type="button" onclick="mostrarSesion(event,'${id}','s3')">📄 Sesión 3</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="UA2-S1-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="UA2-S1-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 1</a></div>
-        <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="UA2-S2-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="UA2-S2-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 2</a><br><br><a href="UA2-S2-RetoExtra.docx" download>⭐ ➡️ Reto Extra - Sesión 2</a></div>
-        <div class="subpanel" id="${id}-s3"><b>📄 Sesión 3</b><br><br><a href="UA2-S3-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 3</a><br><br><a href="UA2-S3-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 3</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 2</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    } else if(m.codigo==="MP1706" && idx===2){
-      manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 3</b><br><br><a href="https://drive.google.com/file/d/1nVPiJOjgpGDf4eLDELdJRkbNdM8qMpSV/preview" target="_blank">📘 ➡️ Pincha aquí para abrir el manual</a>`;
-      presHTML = `<div class="icono-grande">🎞️</div><b>Presentación - Unidad 3</b><br><br><a href="https://drive.google.com/file/d/1kaV6FJM01f0EADEDD5bw0QiQNFW2_dO_/preview" target="_blank">🎞️ ➡️ Pincha aquí para abrir la presentación</a>`;
-      fichasHTML = `<div class="icono-grande">📄</div><b>Fichas - Unidad 3</b><br>Pincha en cada sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-          <button type="button" onclick="mostrarSesion(event,'${id}','s2')">📄 Sesión 2</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="MP1706-UA3-S1-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="MP1706-UA3-S1-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 1</a></div>
-        <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="MP1706-UA3-S2-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="MP1706-UA3-S2-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 2</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 3</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    } else if(m.codigo==="MP1706" && idx===3){
-      manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 4</b><br><br><a href="1706-UA4-Manual.pdf" target="_blank">📘 ➡️ Pincha aquí para abrir el manual de la Unidad 4</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 4</b><br><br><a href="${PRES_MP1706_UA4}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 4</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 4</b><br>Pincha en cada sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-          <button type="button" onclick="mostrarSesion(event,'${id}','s2')">📄 Sesión 2</button>
-          <button type="button" onclick="mostrarSesion(event,'${id}','s3')">📄 Sesión 3</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="MP1706-UA4-S1-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 1 (Mini-Manual DUA)</a><br><br><a href="MP1706-UA4-S1-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 1 (Taller Espacio Digital)</a></div>
-        <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="MP1706-UA4-S2-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="MP1706-UA4-S2-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 2</a></div>
-        <div class="subpanel" id="${id}-s3"><b>📄 Sesión 3</b><br><br><a href="${FICHA_MP1706_UA4_S3_F1}" target="_blank">📝 ➡️ Ficha 1 - Sesión 3 (Taller Práctico 1)</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 4</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    } else if(m.codigo==="MP1706" && idx===4){
-      manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 5</b><br><br><a href="1706-UA5-Manual.pdf" target="_blank">📘 ➡️ Pincha aquí para abrir el manual de la Unidad 5</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 5</b><br><br><a href="${PRES_MP1706_UA5}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 5</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 5</b><br>Pincha en cada sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1706_UA5_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Auditoría exprés)</a><br><br><a href="${FICHA_MP1706_UA5_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Trabajo en parejas)</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 5</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    } else if(m.codigo==="MP1707" && idx===0){
-      manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 1</b><br><br><a href="${PRES_MP1707_UA1}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 1</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 1</b><br>Pincha en la sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA1_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Individual)</a><br><br><a href="${FICHA_MP1707_UA1_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Parejas)</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 1</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    } else if(m.codigo==="MP1707" && idx===1){
-      manualHTML = `<div class="icono-grande">📘📚</div><b>Manuales y Anexos - Unidad 2</b><br><br><a href="${ANEXO1_MP1707_UA2}" download>📄 ➡️ Anexo I - Guía Metodológica (UA2)</a><br><br><a href="${ANEXO2_MP1707_UA2}" download>📄 ➡️ Anexo II - Guía Marca Personal BAE (UA2)</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 2</b><br><br><a href="${PRES_MP1707_UA2}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 2</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 2</b><br>Pincha en la sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA2_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Individual)</a><br><br><a href="${FICHA_MP1707_UA2_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Parejas)</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 2</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    } else if(m.codigo==="MP1707" && idx===2){
-      manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 3</b><br><br><a href="${PRES_MP1707_UA3}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 3</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 3</b><br>Pincha en cada sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-          <button type="button" onclick="mostrarSesion(event,'${id}','s2')">📄 Sesión 2</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA3_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Auditoría de modelos de CV)</a><br><br><a href="${FICHA_MP1707_UA3_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Candidatura a medida)</a><br><br><a href="${ENTREVISTA_MP1707_UA3_S1}" download>🎤 ➡️ Entrevista en panel - Sesión 1</a></div>
-        <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="${FICHA_MP1707_UA3_S2_F1}" download>📝 ➡️ Ficha 1 - Sesión 2 (Perfil profesional digital)</a><br><br><a href="${FICHA_MP1707_UA3_S2_F2}" download>📝 ➡️ Ficha 2 - Sesión 2 (Búsqueda y seguimiento de ofertas)</a><br><br><a href="${ENTREVISTA_MP1707_UA3_S2}" download>🎤 ➡️ Entrevista en panel - Sesión 2</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 3</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    } else if(m.codigo==="MP1707" && idx===3){
-      manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 4</b><br><br><a href="${PRES_MP1707_UA4}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 4</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 4</b><br>Pincha en la sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA4_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Itinerario y vínculo con empresas)</a><br><br><a href="${FICHA_MP1707_UA4_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Innovación, emprendimiento y movilidad)</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 4</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    } else if(m.codigo==="MP1707" && idx===4){
-      manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 5</b><br><br><a href="${PRES_MP1707_UA5}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 5</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 5</b><br>Pincha en cada sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-          <button type="button" onclick="mostrarSesion(event,'${id}','s2')">📄 Sesión 2</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA5_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Diagnóstico digital, RGPD e IA)</a><br><br><a href="${FICHA_MP1707_UA5_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Marca profesional y bienestar digital)</a></div>
-        <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="${FICHA_MP1707_UA5_S2_F1}" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="${FICHA_MP1707_UA5_S2_F2}" download>📝 ➡️ Ficha 2 - Sesión 2</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 5</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    } else if(m.codigo==="MP1707" && idx===5){
-      manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 6</b><br><br><a href="${PRES_MP1707_UA6}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 6</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 6</b><br>Pincha en la sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA6_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Investigación guiada: ODS e impactos)</a><br><br><a href="${FICHA_MP1707_UA6_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Proyecto ABP: Reto Sostenible)</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 6</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    } else if(m.codigo==="MP1783" && idx===0){
-      manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 1</b><br><br><a href="${MANUAL_MP1783_UA1}" target="_blank">📘 ➡️ Pincha aquí para abrir el manual de la Unidad 1</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 1</b><br><br><a href="${PRES_MP1783_UA1}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 1</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 1</b><br>Pincha en cada sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-          <button type="button" onclick="mostrarSesion(event,'${id}','s2')">📄 Sesión 2</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1783_UA1_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Auditoría normativa y de calidad en FP)</a><br><br><a href="${FICHA_MP1783_UA1_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Esquema comparativo y simulador de calificación)</a><br><br><a href="${FICHA_MP1783_UA1_S1_F3}" download>📝 ➡️ Ficha 3 - Sesión 1 (Circuito documental de la evaluación)</a></div>
-        <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="${FICHA_MP1783_UA1_S2_F1}" download>📝 ➡️ Ficha 1 - Sesión 2 (Clasificación de situaciones formativas)</a><br><br><a href="${FICHA_MP1783_UA1_S2_F2}" download>📝 ➡️ Ficha 2 - Sesión 2 (Diseño de una planificación básica)</a><br><br><a href="${FICHA_MP1783_UA1_S2_F3}" download>📝 ➡️ Ficha 3 - Sesión 2 (Selección de evidencias de aprendizaje)</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 1</b><br>Accede a los formularios de la unidad:<br><br><a href="${CUEST_EVAL_MP1783_UA1}" target="_blank">📋 ➡️ Cuestionario UA1</a><br><br><a href="${CUEST_AUTO_MP1783_UA1}" target="_blank">🪞 ➡️ Cuestionario de Autoevaluación UA1</a>`;
-    } else if(m.codigo==="MP1783" && idx===1){
-      manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 2</b><br><br><a href="${MANUAL_MP1783_UA2}" target="_blank">📘 ➡️ Pincha aquí para abrir el manual de la Unidad 2</a>`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 2</b><br><br><a href="${PRES_MP1783_UA2}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 2</a>`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 2</b><br>Pincha en la sesión 👇
-        <div class="subtabs">
-          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
-        </div>
-        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1783_UA2_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Identificación y clasificación de técnicas de evaluación)</a><br><br><a href="${FICHA_MP1783_UA2_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Análisis comparativo de instrumentos de evaluación)</a><br><br><a href="${FICHA_MP1783_UA2_S1_F3}" download>📝 ➡️ Ficha 3 - Sesión 1 (Análisis de modelos de instrumentos)</a></div>`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 2</b><br>Accede a los formularios de la unidad:<br><br><a href="${CUEST_EVAL_MP1783_UA2}" target="_blank">📋 ➡️ Cuestionario UA2</a><br><br><a href="${CUEST_AUTO_MP1783_UA2}" target="_blank">🪞 ➡️ Cuestionario de Autoevaluación UA2</a>`;
-    } else {
-      manualHTML = `<div class="icono-grande">📘📚</div><b>Manual</b><br>Aquí va solo el manual de esta unidad.`;
-      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación</b><br>Aquí va solo la presentación de esta unidad.`;
-      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas</b><br>Aquí van las fichas de esta unidad.`;
-      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
-    }
-    let botonesAlumnos = "";
-    let panelesAlumnos = "";
-    ALUMNOS.forEach((a, ai)=>{
-      botonesAlumnos += `<button type="button" class="alumno" onclick="mostrarPanel(event,'${id}','alumno${ai}')">👤 ${a.nombre}</button>`;
-      panelesAlumnos += `<div class="panel" id="${id}-alumno${ai}"><div class="icono-grande">👤📂</div><b>Carpeta de ${a.nombre}</b><br>Entra en tu carpeta para entregar y ver tus actividades corregidas.<br><br><a href="${a.link}" target="_blank">📂 ➡️ Pincha aquí para entrar en tu carpeta, ${a.nombre}</a></div>`;
-    });
-    html += `<div class="ua" onclick="document.getElementById('body-${id}').classList.toggle('open')">
-      <div class="ua-icono">${icono}</div>
-      <div class="ua-texto">
-      <h3>📁 Unidad ${idx+1} - ${ua[0]}</h3>
-      <p>${ua[1]}</p>
-      <div class="ua-body" id="body-${id}" onclick="event.stopPropagation()">
-        <div class="tabs">
-          <button type="button" onclick="mostrarPanel(event,'${id}','manual')">📘 Manual</button>
-          <button type="button" onclick="mostrarPanel(event,'${id}','cuestionarios')">📝 Cuestionarios</button>
-          <button type="button" onclick="mostrarPanel(event,'${id}','presentacion')">🎨 Presentación</button>
-          <button type="button" onclick="mostrarPanel(event,'${id}','fichas')">📄 Fichas</button>
-          ${botonesAlumnos}
-        </div>
-        <div class="panel active" id="${id}-manual">${manualHTML}</div>
-        <div class="panel" id="${id}-cuestionarios">${cuestHTML}</div>
-        <div class="panel" id="${id}-presentacion">${presHTML}</div>
-        <div class="panel" id="${id}-fichas">${fichasHTML}</div>
-        ${panelesAlumnos}
-      </div>
-      </div>
-    </div>`;
-  });
-  contenido.innerHTML = html;
-  window.scrollTo(0,0);
-}
+<footer>
+  Plataforma de Formación Profesional — Ministerio de Educación y FP | Soporte: ayuda.fpvirtual.gob.es | v2.4.1 | Accesibilidad | Aviso legal | Privacidad
+</footer>
 
-function mostrarPanel(e, id, cual){
-  e.stopPropagation();
-  let botones = e.target.parentElement.querySelectorAll("button");
-  botones.forEach(b=>b.classList.remove("active"));
-  e.target.classList.add("active");
-  let todos = ["fichas","manual","cuestionarios","presentacion"];
-  ALUMNOS.forEach((a, ai)=>{ todos.push("alumno"+ai); });
-  todos.forEach(k=>{
-    let el = document.getElementById(id+"-"+k);
-    if(el) el.classList.remove("active");
-  });
-  const target = document.getElementById(id+"-"+cual);
-  if(target) target.classList.add("active");
-}
-
-function mostrarSesion(e, id, cual){
-  e.stopPropagation();
-  let botones = e.target.parentElement.querySelectorAll("button");
-  botones.forEach(b=>b.classList.remove("active"));
-  e.target.classList.add("active");
-  ["s1","s2","s3"].forEach(k=>{
-    let el = document.getElementById(id+"-"+k);
-    if(el) el.classList.remove("active");
-  });
-  const target = document.getElementById(id+"-"+cual);
-  if(target) target.classList.add("active");
-}
-
-function comprobarCodigo(){
-  const input = document.getElementById("input-codigo");
-  const error = document.getElementById("mensaje-error");
-  const pantalla = document.getElementById("pantalla-codigo");
-  const valor = input ? input.value.trim().toUpperCase() : "";
-  if(valor === CODIGO_CORRECTO){
-    if(pantalla) pantalla.style.display = "none";
-    if(error) error.style.display = "none";
-    try { sessionStorage.setItem("accesoSSC", "ok"); } catch(e) {}
-    pintarInicio();
-  } else {
-    if(error) error.style.display = "block";
-    if(input){
-      input.value = "";
-      input.focus();
-    }
-  }
-}
-
-document.getElementById("input-codigo").addEventListener("keydown", function(e){
-  if(e.key === "Enter"){
-    e.preventDefault();
-    comprobarCodigo();
-  }
-});
-
-try {
-  if(sessionStorage.getItem("accesoSSC") === "ok"){
-    const pantalla = document.getElementById("pantalla-codigo");
-    if(pantalla) pantalla.style.display = "none";
-    pintarInicio();
-  }
-} catch(e) {}
-</script>
 </body>
 </html>
