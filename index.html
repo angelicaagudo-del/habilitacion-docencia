@@ -154,6 +154,15 @@ const FICHA_MP1783_UA1_S1_F3 = "MP1783/MP1783-UA1-S1-Ficha3.docx";
 const FICHA_MP1783_UA1_S2_F1 = "MP1783/MP1783-UA1-S2-Ficha1.docx";
 const FICHA_MP1783_UA1_S2_F2 = "MP1783/MP1783-UA1-S2-Ficha2.docx";
 const FICHA_MP1783_UA1_S2_F3 = "MP1783/MP1783-UA1-S2-Ficha3.docx";
+const CUEST_EVAL_MP1783_UA1 = "https://forms.gle/f3DtF45CaZze78iT7";
+const CUEST_AUTO_MP1783_UA1 = "https://forms.gle/jPgEH1jhp6seHaZm8";
+const MANUAL_MP1783_UA2 = "MP1783/MP1783-UA2-Manual.pdf";
+const PRES_MP1783_UA2 = "MP1783/MP1783-UA2-Presentacion.pdf";
+const FICHA_MP1783_UA2_S1_F1 = "MP1783/MP1783-UA2-S1-Ficha1.docx";
+const FICHA_MP1783_UA2_S1_F2 = "MP1783/MP1783-UA2-S1-Ficha2.docx";
+const FICHA_MP1783_UA2_S1_F3 = "MP1783/MP1783-UA2-S1-Ficha3.docx";
+const CUEST_EVAL_MP1783_UA2 = "https://forms.gle/7GP1hs78iZbv2yGv9";
+const CUEST_AUTO_MP1783_UA2 = "https://forms.gle/3xU9x7Uam43C1xDe7";
 const CRONOGRAMA_IMG = "CRONOGRAMA-CURSO.jpeg";
 const ICONOS = ["📚","✏️","💻","🎯","🧑‍🏫","🌟","📖","🎨"];
 const MODULOS = [
@@ -262,6 +271,7 @@ function pintarModulo(){
     let manualHTML = "";
     let presHTML = "";
     let fichasHTML = "";
+    let cuestHTML = "";
     if(m.codigo==="MP1706" && idx===0){
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual - Unidad 1</b><br><br><a href="${MANUAL_MP1706_UA1}" target="_blank">📘 ➡️ Pincha aquí para abrir el manual</a><br><br><a href="${ANEXO1_UA1}" target="_blank">📄 ➡️ Pincha aquí para abrir el Anexo 1</a><br><br><a href="${ANEXO2_UA1}" target="_blank">📄 ➡️ Pincha aquí para abrir el Anexo 2</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 1</b><br><br><a href="${PRES_MP1706_UA1}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación</a>`;
@@ -274,6 +284,7 @@ function pintarModulo(){
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="UA1-S1-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="UA1-S1-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 1</a></div>
         <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="UA1-S2-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="UA1-S2-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 2</a></div>
         <div class="subpanel" id="${id}-s3"><b>📄 Sesión 3</b><br><br><a href="UA1-S3-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 3</a><br><br><a href="UA1-S3-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 3</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 1</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     } else if(m.codigo==="MP1706" && idx===1){
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual - Unidad 2</b><br><br><a href="${MANUAL_MP1706_UA2}" target="_blank">📘 ➡️ Pincha aquí para abrir el manual</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 2</b><br><br><a href="${PRES_MP1706_UA2}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación</a>`;
@@ -286,6 +297,7 @@ function pintarModulo(){
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="UA2-S1-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="UA2-S1-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 1</a></div>
         <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="UA2-S2-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="UA2-S2-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 2</a><br><br><a href="UA2-S2-RetoExtra.docx" download>⭐ ➡️ Reto Extra - Sesión 2</a></div>
         <div class="subpanel" id="${id}-s3"><b>📄 Sesión 3</b><br><br><a href="UA2-S3-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 3</a><br><br><a href="UA2-S3-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 3</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 2</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     } else if(m.codigo==="MP1706" && idx===2){
       manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 3</b><br><br><a href="https://drive.google.com/file/d/1nVPiJOjgpGDf4eLDELdJRkbNdM8qMpSV/preview" target="_blank">📘 ➡️ Pincha aquí para abrir el manual</a>`;
       presHTML = `<div class="icono-grande">🎞️</div><b>Presentación - Unidad 3</b><br><br><a href="https://drive.google.com/file/d/1kaV6FJM01f0EADEDD5bw0QiQNFW2_dO_/preview" target="_blank">🎞️ ➡️ Pincha aquí para abrir la presentación</a>`;
@@ -296,6 +308,7 @@ function pintarModulo(){
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="MP1706-UA3-S1-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="MP1706-UA3-S1-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 1</a></div>
         <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="MP1706-UA3-S2-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="MP1706-UA3-S2-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 2</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 3</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     } else if(m.codigo==="MP1706" && idx===3){
       manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 4</b><br><br><a href="1706-UA4-Manual.pdf" target="_blank">📘 ➡️ Pincha aquí para abrir el manual de la Unidad 4</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 4</b><br><br><a href="${PRES_MP1706_UA4}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 4</a>`;
@@ -308,6 +321,7 @@ function pintarModulo(){
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="MP1706-UA4-S1-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 1 (Mini-Manual DUA)</a><br><br><a href="MP1706-UA4-S1-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 1 (Taller Espacio Digital)</a></div>
         <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="MP1706-UA4-S2-Ficha1.docx" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="MP1706-UA4-S2-Ficha2.docx" download>📝 ➡️ Ficha 2 - Sesión 2</a></div>
         <div class="subpanel" id="${id}-s3"><b>📄 Sesión 3</b><br><br><a href="${FICHA_MP1706_UA4_S3_F1}" target="_blank">📝 ➡️ Ficha 1 - Sesión 3 (Taller Práctico 1)</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 4</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     } else if(m.codigo==="MP1706" && idx===4){
       manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 5</b><br><br><a href="1706-UA5-Manual.pdf" target="_blank">📘 ➡️ Pincha aquí para abrir el manual de la Unidad 5</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 5</b><br><br><a href="${PRES_MP1706_UA5}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 5</a>`;
@@ -316,6 +330,7 @@ function pintarModulo(){
           <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1706_UA5_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Auditoría exprés)</a><br><br><a href="${FICHA_MP1706_UA5_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Trabajo en parejas)</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 5</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     } else if(m.codigo==="MP1707" && idx===0){
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 1</b><br><br><a href="${PRES_MP1707_UA1}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 1</a>`;
@@ -324,6 +339,7 @@ function pintarModulo(){
           <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA1_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Individual)</a><br><br><a href="${FICHA_MP1707_UA1_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Parejas)</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 1</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     } else if(m.codigo==="MP1707" && idx===1){
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manuales y Anexos - Unidad 2</b><br><br><a href="${ANEXO1_MP1707_UA2}" download>📄 ➡️ Anexo I - Guía Metodológica (UA2)</a><br><br><a href="${ANEXO2_MP1707_UA2}" download>📄 ➡️ Anexo II - Guía Marca Personal BAE (UA2)</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 2</b><br><br><a href="${PRES_MP1707_UA2}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 2</a>`;
@@ -332,6 +348,7 @@ function pintarModulo(){
           <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA2_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Individual)</a><br><br><a href="${FICHA_MP1707_UA2_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Parejas)</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 2</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     } else if(m.codigo==="MP1707" && idx===2){
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 3</b><br><br><a href="${PRES_MP1707_UA3}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 3</a>`;
@@ -342,6 +359,7 @@ function pintarModulo(){
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA3_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Auditoría de modelos de CV)</a><br><br><a href="${FICHA_MP1707_UA3_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Candidatura a medida)</a><br><br><a href="${ENTREVISTA_MP1707_UA3_S1}" download>🎤 ➡️ Entrevista en panel - Sesión 1</a></div>
         <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="${FICHA_MP1707_UA3_S2_F1}" download>📝 ➡️ Ficha 1 - Sesión 2 (Perfil profesional digital)</a><br><br><a href="${FICHA_MP1707_UA3_S2_F2}" download>📝 ➡️ Ficha 2 - Sesión 2 (Búsqueda y seguimiento de ofertas)</a><br><br><a href="${ENTREVISTA_MP1707_UA3_S2}" download>🎤 ➡️ Entrevista en panel - Sesión 2</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 3</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     } else if(m.codigo==="MP1707" && idx===3){
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 4</b><br><br><a href="${PRES_MP1707_UA4}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 4</a>`;
@@ -350,6 +368,7 @@ function pintarModulo(){
           <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA4_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Itinerario y vínculo con empresas)</a><br><br><a href="${FICHA_MP1707_UA4_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Innovación, emprendimiento y movilidad)</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 4</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     } else if(m.codigo==="MP1707" && idx===4){
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 5</b><br><br><a href="${PRES_MP1707_UA5}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 5</a>`;
@@ -360,6 +379,7 @@ function pintarModulo(){
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA5_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Diagnóstico digital, RGPD e IA)</a><br><br><a href="${FICHA_MP1707_UA5_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Marca profesional y bienestar digital)</a></div>
         <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="${FICHA_MP1707_UA5_S2_F1}" download>📝 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="${FICHA_MP1707_UA5_S2_F2}" download>📝 ➡️ Ficha 2 - Sesión 2</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 5</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     } else if(m.codigo==="MP1707" && idx===5){
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual general de MP1707</b><br>El manual completo del módulo está disponible arriba, fuera de las unidades.<br><br><a href="${MANUAL_MP1707}" target="_blank">📘 ➡️ Abrir manual general de MP1707</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 6</b><br><br><a href="${PRES_MP1707_UA6}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 6</a>`;
@@ -368,6 +388,7 @@ function pintarModulo(){
           <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1707_UA6_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Investigación guiada: ODS e impactos)</a><br><br><a href="${FICHA_MP1707_UA6_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Proyecto ABP: Reto Sostenible)</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios de la Unidad 6</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     } else if(m.codigo==="MP1783" && idx===0){
       manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 1</b><br><br><a href="${MANUAL_MP1783_UA1}" target="_blank">📘 ➡️ Pincha aquí para abrir el manual de la Unidad 1</a>`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 1</b><br><br><a href="${PRES_MP1783_UA1}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 1</a>`;
@@ -378,10 +399,21 @@ function pintarModulo(){
         </div>
         <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1783_UA1_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Auditoría normativa y de calidad en FP)</a><br><br><a href="${FICHA_MP1783_UA1_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Esquema comparativo y simulador de calificación)</a><br><br><a href="${FICHA_MP1783_UA1_S1_F3}" download>📝 ➡️ Ficha 3 - Sesión 1 (Circuito documental de la evaluación)</a></div>
         <div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="${FICHA_MP1783_UA1_S2_F1}" download>📝 ➡️ Ficha 1 - Sesión 2 (Clasificación de situaciones formativas)</a><br><br><a href="${FICHA_MP1783_UA1_S2_F2}" download>📝 ➡️ Ficha 2 - Sesión 2 (Diseño de una planificación básica)</a><br><br><a href="${FICHA_MP1783_UA1_S2_F3}" download>📝 ➡️ Ficha 3 - Sesión 2 (Selección de evidencias de aprendizaje)</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 1</b><br>Accede a los formularios de la unidad:<br><br><a href="${CUEST_EVAL_MP1783_UA1}" target="_blank">📋 ➡️ Cuestionario UA1</a><br><br><a href="${CUEST_AUTO_MP1783_UA1}" target="_blank">🪞 ➡️ Cuestionario de Autoevaluación UA1</a>`;
+    } else if(m.codigo==="MP1783" && idx===1){
+      manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 2</b><br><br><a href="${MANUAL_MP1783_UA2}" target="_blank">📘 ➡️ Pincha aquí para abrir el manual de la Unidad 2</a>`;
+      presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación - Unidad 2</b><br><br><a href="${PRES_MP1783_UA2}" target="_blank">🎨 ➡️ Pincha aquí para abrir la presentación de la Unidad 2</a>`;
+      fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 2</b><br>Pincha en la sesión 👇
+        <div class="subtabs">
+          <button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button>
+        </div>
+        <div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1783_UA2_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Identificación y clasificación de técnicas de evaluación)</a><br><br><a href="${FICHA_MP1783_UA2_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Análisis comparativo de instrumentos de evaluación)</a><br><br><a href="${FICHA_MP1783_UA2_S1_F3}" download>📝 ➡️ Ficha 3 - Sesión 1 (Análisis de modelos de instrumentos)</a></div>`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 2</b><br>Accede a los formularios de la unidad:<br><br><a href="${CUEST_EVAL_MP1783_UA2}" target="_blank">📋 ➡️ Cuestionario UA2</a><br><br><a href="${CUEST_AUTO_MP1783_UA2}" target="_blank">🪞 ➡️ Cuestionario de Autoevaluación UA2</a>`;
     } else {
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual</b><br>Aquí va solo el manual de esta unidad.`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación</b><br>Aquí va solo la presentación de esta unidad.`;
       fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas</b><br>Aquí van las fichas de esta unidad.`;
+      cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
     }
     let botonesAlumnos = "";
     let panelesAlumnos = "";
@@ -397,11 +429,13 @@ function pintarModulo(){
       <div class="ua-body" id="body-${id}" onclick="event.stopPropagation()">
         <div class="tabs">
           <button type="button" onclick="mostrarPanel(event,'${id}','manual')">📘 Manual</button>
+          <button type="button" onclick="mostrarPanel(event,'${id}','cuestionarios')">📝 Cuestionarios</button>
           <button type="button" onclick="mostrarPanel(event,'${id}','presentacion')">🎨 Presentación</button>
           <button type="button" onclick="mostrarPanel(event,'${id}','fichas')">📄 Fichas</button>
           ${botonesAlumnos}
         </div>
         <div class="panel active" id="${id}-manual">${manualHTML}</div>
+        <div class="panel" id="${id}-cuestionarios">${cuestHTML}</div>
         <div class="panel" id="${id}-presentacion">${presHTML}</div>
         <div class="panel" id="${id}-fichas">${fichasHTML}</div>
         ${panelesAlumnos}
@@ -418,7 +452,7 @@ function mostrarPanel(e, id, cual){
   let botones = e.target.parentElement.querySelectorAll("button");
   botones.forEach(b=>b.classList.remove("active"));
   e.target.classList.add("active");
-  let todos = ["fichas","manual","presentacion"];
+  let todos = ["fichas","manual","cuestionarios","presentacion"];
   ALUMNOS.forEach((a, ai)=>{ todos.push("alumno"+ai); });
   todos.forEach(k=>{
     let el = document.getElementById(id+"-"+k);
