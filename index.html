@@ -25,27 +25,14 @@ body{
   background-color:var(--paper);
   background-image:
     radial-gradient(rgba(15,42,68,0.045) 1px, transparent 0),
-    radial-gradient(rgba(200,100,75,0.04) 1px, transparent 0);
-  background-size:24px 24px;
-  background-position:0 0, 12px 12px;
+    radial-gradient(rgba(200,100,75,0.04) 1px, transparent 0),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' viewBox='0 0 360 360'%3E%3Cg fill='none' opacity='0.34'%3E%3Cpath d='M18 46C18 30 30 20 46 20C62 20 74 30 74 46H18Z' fill='%23F5E6BE' stroke='%23C9982E' stroke-width='2'/%3E%3Ccircle cx='52' cy='105' r='17' stroke='%237B5E8C' stroke-width='4.5' stroke-dasharray='5 4'/%3E%3Cpath d='M22 155L66 199M66 155L22 199' stroke='%2346637F' stroke-width='4.5' stroke-linecap='round'/%3E%3Crect x='295' y='34' width='46' height='30' rx='5' fill='%23D4DFEA' stroke='%2346637F' stroke-width='2'/%3E%3Ccircle cx='318' cy='105' r='16' fill='%23D5E7DC' stroke='%235C8D6E' stroke-width='2'/%3E%3Cpath d='M318 121V92M318 104C307 104 303 96 303 88M318 109C329 109 333 101 333 93' stroke='%235C8D6E' stroke-width='2' stroke-linecap='round'/%3E%3Crect x='24' y='265' width='48' height='60' rx='6' fill='%23FAF7F0' stroke='%23C8644B' stroke-width='2'/%3E%3Cline x1='34' y1='283' x2='62' y2='283' stroke='%23C8644B' stroke-width='2'/%3E%3Cline x1='34' y1='298' x2='62' y2='298' stroke='%23C8644B' stroke-width='2'/%3E%3Ccircle cx='318' cy='295' r='18' fill='%23F4D4CB' stroke='%23C8644B' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:24px 24px, 24px 24px, 360px 360px;
+  background-position:0 0, 12px 12px, center top;
+  background-repeat:repeat, repeat, repeat;
   color:var(--navy);
-  position:relative;
   overflow-x:hidden;
   min-height:100vh;
-}
-/* Decoración lateral 2D sutil en bordes (no tapa contenido) */
-.decor-lateral{
-  position:fixed;
-  top:90px;
-  width:110px;
-  pointer-events:none;
-  z-index:0;
-  opacity:0.55;
-}
-.decor-izq{left:8px}
-.decor-der{right:8px}
-@media (max-width:1160px){
-  .decor-lateral{display:none}
 }
 
 /* Cabecera azul oscuro sólido */
@@ -226,7 +213,7 @@ main{
   margin-top:12px;
 }
 
-/* Rejilla de módulos estilo tarjeta de referencia */
+/* Rejilla de módulos */
 .rejilla-modulos{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
@@ -447,27 +434,6 @@ footer{
 </style>
 </head>
 <body>
-<!-- Ilustración 2D decorativa en márgenes laterales -->
-<svg class="decor-lateral decor-izq" viewBox="0 0 120 460" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <path d="M24 52C24 34 38 22 56 22C74 22 88 34 88 52H24Z" fill="#F5E6BE" stroke="#C9982E" stroke-width="2.5"/>
-  <circle cx="64" cy="128" r="24" stroke="#7B5E8C" stroke-width="6" stroke-dasharray="7 5"/>
-  <circle cx="64" cy="128" r="9" fill="#E3D7EC" stroke="#7B5E8C" stroke-width="2.5"/>
-  <path d="M28 210L86 268M86 210L28 268" stroke="#46637F" stroke-width="6" stroke-linecap="round"/>
-  <rect x="26" y="330" width="66" height="54" rx="8" fill="#CFE8E5" stroke="#2A7B76" stroke-width="2.5"/>
-  <path d="M40 384V354H54V384M64 384V362H78V384" stroke="#2A7B76" stroke-width="2.5"/>
-</svg>
-<svg class="decor-lateral decor-der" viewBox="0 0 120 460" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <rect x="24" y="32" width="72" height="44" rx="6" fill="#D4DFEA" stroke="#46637F" stroke-width="2.5"/>
-  <rect x="18" y="76" width="84" height="8" rx="4" fill="#46637F"/>
-  <circle cx="60" cy="145" r="22" fill="#D5E7DC" stroke="#5C8D6E" stroke-width="2.5"/>
-  <path d="M60 167V128M60 144C46 144 40 134 40 124M60 150C74 150 80 140 80 130" stroke="#5C8D6E" stroke-width="2.5" stroke-linecap="round"/>
-  <rect x="28" y="235" width="64" height="82" rx="8" fill="#FAF7F0" stroke="#C8644B" stroke-width="2.5"/>
-  <line x1="42" y1="258" x2="78" y2="258" stroke="#C8644B" stroke-width="2.5"/>
-  <line x1="42" y1="276" x2="78" y2="276" stroke="#C8644B" stroke-width="2.5"/>
-  <line x1="42" y1="294" x2="66" y2="294" stroke="#C8644B" stroke-width="2.5"/>
-  <circle cx="62" cy="378" r="24" fill="#F4D4CB" stroke="#C8644B" stroke-width="2.5"/>
-</svg>
-
 <div id="pantalla-codigo">
   <div id="caja-codigo">
     <div style="font-size:48px">🔒🎓</div>
