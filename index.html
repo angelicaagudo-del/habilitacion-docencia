@@ -5,94 +5,502 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SSC_C_017_5B - Habilitación para la Docencia</title>
 <style>
+:root{
+  --navy:#0F2A44;
+  --navy-dark:#091a2b;
+  --paper:#F7F3E9;
+  --paper-card:#FAF7F0;
+  --border:#ded8c8;
+  --teal:#2A7B76;
+  --mustard:#C9982E;
+  --terracotta:#C8644B;
+  --sage:#5C8D6E;
+  --slate:#46637F;
+  --plum:#7B5E8C;
+}
 *{box-sizing:border-box}
-body{font-family:Arial,sans-serif;margin:0;background:#F7F3E9;color:#222}
-header{background:#0F2A44;color:white;border-bottom:4px solid #091b2d;box-shadow:0 4px 14px rgba(0,0,0,.12)}
-.cabecera-banner{width:100%;max-width:900px;margin:0 auto;padding:16px 16px 0;text-align:center}
-.cabecera-banner img{width:100%;max-height:280px;object-fit:contain;border-radius:16px;display:block;margin:0 auto;background:rgba(255,255,255,0.12);padding:6px}
-.cabecera-texto{max-width:900px;margin:0 auto;padding:16px 16px 22px;text-align:center}
-.cabecera-texto h1{margin:0;font-size:25px;color:#ffffff;text-shadow:0 2px 6px rgba(0,0,0,0.25)}
-.cabecera-texto p{margin:8px 0 0;color:#eff6ff;font-size:14px;line-height:1.45}
-main{max-width:900px;margin:auto;padding:16px}
-.boton-volver{display:inline-block;background:white;color:#0F2A44;padding:10px 16px;border-radius:20px;font-weight:bold;text-decoration:none;margin-bottom:12px;border:1px solid #d6d0c4;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-.modulo-titulo{background:#FAF8F3;border-radius:16px;padding:16px;margin-bottom:16px;border:1px solid #e2ddd0;box-shadow:0 4px 14px rgba(0,0,0,.06);border-left:8px solid #1E5B63}
-.modulo-titulo h2{margin:0;color:#1E5B63;font-size:20px}
-.modulo-titulo p{margin:6px 0 0;color:#555;font-size:14px}
-.manual-modulo{background:#FAF8F3;border-radius:16px;padding:16px;margin-bottom:16px;border:1px solid #e2ddd0;box-shadow:0 4px 14px rgba(0,0,0,.06);border-left:8px solid #0284c7}
-.manual-modulo h3{margin:0 0 6px;color:#0369a1;font-size:17px}
-.manual-modulo p{margin:0 0 10px;color:#555;font-size:14px}
-.manual-modulo a{display:inline-block;background:#0284c7;color:white;padding:10px 16px;border-radius:20px;text-decoration:none;font-weight:bold}
-.barra-superior{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
-.pestana-cronograma{display:inline-flex;align-items:center;gap:8px;background:#e6f0ec;color:#1E5B63;border:2px solid #1E5B63;padding:11px 18px;border-radius:20px;font-weight:bold;font-size:15px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.06)}
-.pestana-cronograma.active{background:#1E5B63;color:white}
-.panel-cronograma{display:none;background:#FAF8F3;border-radius:16px;padding:18px;margin-bottom:16px;border:1px solid #e2ddd0;box-shadow:0 4px 14px rgba(0,0,0,.06);border-left:8px solid #1E5B63;text-align:center}
+body{
+  font-family:'Segoe UI',Arial,sans-serif;
+  margin:0;
+  background-color:var(--paper);
+  background-image:
+    radial-gradient(rgba(15,42,68,0.045) 1px, transparent 0),
+    radial-gradient(rgba(200,100,75,0.04) 1px, transparent 0);
+  background-size:24px 24px;
+  background-position:0 0, 12px 12px;
+  color:var(--navy);
+  position:relative;
+  overflow-x:hidden;
+  min-height:100vh;
+}
+/* Decoración lateral 2D sutil en bordes (no tapa contenido) */
+.decor-lateral{
+  position:fixed;
+  top:90px;
+  width:110px;
+  pointer-events:none;
+  z-index:0;
+  opacity:0.55;
+}
+.decor-izq{left:8px}
+.decor-der{right:8px}
+@media (max-width:1160px){
+  .decor-lateral{display:none}
+}
+
+/* Cabecera azul oscuro sólido */
+header{
+  position:relative;
+  z-index:2;
+  background:var(--navy);
+  color:#ffffff;
+  border-bottom:4px solid var(--navy-dark);
+  box-shadow:0 4px 14px rgba(15,42,68,0.14);
+}
+.cabecera-inner{
+  max-width:960px;
+  margin:0 auto;
+  padding:14px 18px 18px;
+}
+.barra-superior-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  padding-bottom:10px;
+  border-bottom:1px solid rgba(255,255,255,0.14);
+}
+.marca-header{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.marca-header img{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  object-fit:cover;
+  border:2px solid rgba(255,255,255,0.75);
+  background:#ffffff;
+}
+.marca-titulo{
+  font-weight:700;
+  font-size:16px;
+  letter-spacing:0.3px;
+  color:#ffffff;
+}
+.cabecera-banner{
+  margin-top:14px;
+  text-align:center;
+}
+.cabecera-banner img{
+  width:100%;
+  max-height:220px;
+  object-fit:contain;
+  border-radius:14px;
+  display:block;
+  margin:0 auto;
+  background:rgba(255,255,255,0.08);
+  padding:6px;
+  border:1px solid rgba(255,255,255,0.14);
+}
+.cabecera-texto{
+  max-width:900px;
+  margin:12px auto 0;
+  text-align:center;
+}
+.cabecera-texto h1{
+  margin:0;
+  font-size:23px;
+  color:#ffffff;
+  font-weight:700;
+}
+.cabecera-texto p{
+  margin:6px 0 0;
+  color:#e2e8f0;
+  font-size:14px;
+  line-height:1.45;
+}
+
+main{
+  position:relative;
+  z-index:1;
+  max-width:960px;
+  margin:auto;
+  padding:18px 16px 28px;
+}
+
+.boton-volver{
+  display:inline-block;
+  background:var(--paper-card);
+  color:var(--navy);
+  padding:9px 16px;
+  border-radius:12px;
+  font-weight:700;
+  text-decoration:none;
+  margin-bottom:14px;
+  border:1px solid var(--border);
+  box-shadow:0 2px 6px rgba(15,42,68,0.06);
+}
+.boton-volver:hover{border-color:var(--teal);color:var(--teal)}
+
+.modulo-titulo{
+  background:var(--paper-card);
+  border-radius:16px;
+  padding:16px 18px;
+  margin-bottom:16px;
+  border:1px solid var(--border);
+  box-shadow:0 4px 12px rgba(15,42,68,0.06);
+  border-left:7px solid var(--teal);
+}
+.modulo-titulo h2{margin:0;color:var(--teal);font-size:20px}
+.modulo-titulo p{margin:6px 0 0;color:#475569;font-size:14px}
+
+.manual-modulo{
+  background:var(--paper-card);
+  border-radius:16px;
+  padding:16px 18px;
+  margin-bottom:16px;
+  border:1px solid var(--border);
+  box-shadow:0 4px 12px rgba(15,42,68,0.06);
+  border-left:7px solid var(--slate);
+}
+.manual-modulo h3{margin:0 0 6px;color:var(--navy);font-size:17px}
+.manual-modulo p{margin:0 0 10px;color:#475569;font-size:14px}
+.manual-modulo a{
+  display:inline-block;
+  background:var(--navy);
+  color:white;
+  padding:9px 16px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:700;
+}
+
+.barra-superior{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:16px;
+}
+.pestana-cronograma{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:var(--paper-card);
+  color:var(--navy);
+  border:1.5px solid var(--border);
+  padding:10px 18px;
+  border-radius:12px;
+  font-weight:700;
+  font-size:14px;
+  cursor:pointer;
+  box-shadow:0 3px 10px rgba(15,42,68,0.06);
+}
+.pestana-cronograma:hover{border-color:var(--teal);color:var(--teal)}
+.pestana-cronograma.active{background:var(--navy);color:#ffffff;border-color:var(--navy)}
+
+.panel-cronograma{
+  display:none;
+  background:var(--paper-card);
+  border-radius:16px;
+  padding:18px;
+  margin-bottom:18px;
+  border:1px solid var(--border);
+  box-shadow:0 4px 12px rgba(15,42,68,0.06);
+  border-left:7px solid var(--teal);
+  text-align:center;
+}
 .panel-cronograma.active{display:block}
-.panel-cronograma h2{margin:0 0 12px;color:#1E5B63;font-size:20px}
-.panel-cronograma img{max-width:100%;height:auto;border-radius:12px;border:1px solid #d6d0c4;margin-top:8px}
-.panel-cronograma a.btn-descarga{display:inline-block;background:#1E5B63;color:white;padding:10px 16px;border-radius:20px;text-decoration:none;font-weight:bold;margin-top:12px}
-.rejilla-modulos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.tarjeta{background:#FAF8F3;border-radius:18px;padding:18px 14px;box-shadow:0 4px 14px rgba(0,0,0,.06);cursor:pointer;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:space-between;min-height:205px;border:1px solid #e2ddd0;transition:transform .15s,border-color .15s}
-.tarjeta:hover{transform:translateY(-2px);border-color:#1E5B63}
-.icono-principal{font-size:42px;width:68px;height:68px;display:flex;align-items:center;justify-content:center;border-radius:18px;margin-bottom:10px}
-.c1{background:#dbeafe}.c2{background:#ffedd5}.c3{background:#dcfce7}.c4{background:#e9d5ff}.c5{background:#fef9c3}.c6{background:#fee2e2}.c7{background:#ccfbf1}.c8{background:#fce7f3}
+.panel-cronograma h2{margin:0 0 12px;color:var(--teal);font-size:20px}
+.panel-cronograma img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--border);margin-top:8px}
+.panel-cronograma a.btn-descarga{
+  display:inline-block;
+  background:var(--teal);
+  color:white;
+  padding:10px 16px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:700;
+  margin-top:12px;
+}
+
+/* Rejilla de módulos estilo tarjeta de referencia */
+.rejilla-modulos{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:16px;
+}
+.tarjeta{
+  background:var(--paper-card);
+  border-radius:16px;
+  padding:20px 16px 14px;
+  box-shadow:0 4px 12px rgba(15,42,68,0.06);
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  justify-content:space-between;
+  min-height:230px;
+  border:1px solid var(--border);
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease;
+  position:relative;
+  overflow:hidden;
+}
+.tarjeta:hover{
+  transform:translateY(-3px);
+  border-color:var(--teal);
+  box-shadow:0 8px 18px rgba(15,42,68,0.1);
+}
+
+/* Mancha orgánica + pictograma central */
+.mancha-wrap{
+  position:relative;
+  width:92px;
+  height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:10px;
+}
+.mancha-svg{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:0;
+}
+.icono-principal{
+  position:relative;
+  z-index:1;
+  font-size:34px;
+  line-height:1;
+}
+
+/* Colores temáticos por módulo */
+.mod-teal{--accent:#2A7B76;--mancha:#CFE8E5}
+.mod-mustard{--accent:#C9982E;--mancha:#F5E6BE}
+.mod-terracotta{--accent:#C8644B;--mancha:#F4D4CB}
+.mod-sage{--accent:#5C8D6E;--mancha:#D5E7DC}
+.mod-slate{--accent:#46637F;--mancha:#D4DFEA}
+.mod-plum{--accent:#7B5E8C;--mancha:#E3D7EC}
+
 .tarjeta-texto{width:100%}
-.tarjeta h3{margin:0;color:#0F2A44;font-size:16px;line-height:1.3}
-.tarjeta p{margin:8px 0 0;color:#555;font-size:13px;line-height:1.35}
-.tarjeta-pie{margin-top:12px;font-weight:bold;color:#1E5B63;font-size:13px}
-.ua{background:#FAF8F3;border-radius:16px;padding:16px;margin-bottom:12px;border:1px solid #e2ddd0;box-shadow:0 4px 14px rgba(0,0,0,.06);cursor:pointer;display:flex;gap:14px;align-items:flex-start}
-.ua-icono{font-size:38px}
+.tarjeta-codigo{
+  font-weight:800;
+  font-size:15px;
+  color:var(--navy);
+  letter-spacing:0.2px;
+}
+.tarjeta h3{
+  margin:3px 0 0;
+  color:var(--navy);
+  font-size:15px;
+  font-weight:600;
+  line-height:1.35;
+}
+.tarjeta p{
+  margin:6px 0 0;
+  color:#52606d;
+  font-size:12.5px;
+  line-height:1.35;
+}
+.tarjeta-pie{
+  margin-top:12px;
+  width:100%;
+  font-weight:700;
+  color:var(--accent, var(--teal));
+  font-size:12.5px;
+  padding-top:8px;
+  border-top:4px solid var(--accent, var(--teal));
+  border-radius:2px;
+}
+
+/* Unidades de aprendizaje */
+.ua{
+  background:var(--paper-card);
+  border-radius:16px;
+  padding:16px;
+  margin-bottom:12px;
+  border:1px solid var(--border);
+  box-shadow:0 4px 12px rgba(15,42,68,0.06);
+  cursor:pointer;
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+}
+.ua:hover{border-color:var(--teal)}
+.ua-icono{font-size:36px}
 .ua-texto{flex:1}
-.ua h3{margin:0;color:#0F2A44;font-size:17px}
-.ua p{margin:6px 0 12px;color:#555;font-size:14px}
-.ua-body{display:none;border-top:1px solid #e2ddd0;padding-top:12px}
+.ua h3{margin:0;color:var(--navy);font-size:17px}
+.ua p{margin:6px 0 12px;color:#475569;font-size:14px}
+.ua-body{display:none;border-top:1px solid var(--border);padding-top:12px}
 .ua-body.open{display:block}
+
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-.tabs button{border:0;background:#e5e0d5;color:#0F2A44;padding:9px 12px;border-radius:20px;cursor:pointer;font-weight:bold;font-size:13px}
-.tabs button.active{background:#0F2A44;color:white}
-.tabs button.alumno{background:#dcfce7;color:#166534}
-.tabs button.alumno.active{background:#16a34a;color:white}
+.tabs button{
+  border:1px solid var(--border);
+  background:#ece6d8;
+  color:var(--navy);
+  padding:8px 12px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:700;
+  font-size:13px;
+}
+.tabs button.active{background:var(--navy);color:#ffffff;border-color:var(--navy)}
+.tabs button.alumno{background:#e2efe7;color:#1e4d32;border-color:#c2dccb}
+.tabs button.alumno.active{background:#2d6a47;color:#ffffff;border-color:#2d6a47}
+
 .subtabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
-.subtabs button{border:0;background:#ffedd5;color:#9a3412;padding:8px 12px;border-radius:20px;cursor:pointer;font-weight:bold;font-size:13px}
-.subtabs button.active{background:#ea580c;color:white}
-.panel{display:none;background:white;border-radius:12px;padding:14px;font-size:14px;line-height:1.5;border:1px solid #e2ddd0}
+.subtabs button{
+  border:1px solid #e5c9b8;
+  background:#f8e8de;
+  color:#8a3b26;
+  padding:7px 12px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:700;
+  font-size:13px;
+}
+.subtabs button.active{background:var(--terracotta);color:#ffffff;border-color:var(--terracotta)}
+
+.panel{
+  display:none;
+  background:#ffffff;
+  border-radius:12px;
+  padding:14px;
+  font-size:14px;
+  line-height:1.5;
+  border:1px solid var(--border);
+}
 .panel.active{display:block}
-.subpanel{display:none;background:#FAF8F3;border-radius:12px;padding:12px;margin-top:8px;border:1px solid #e2ddd0}
+.subpanel{
+  display:none;
+  background:var(--paper-card);
+  border-radius:12px;
+  padding:12px;
+  margin-top:8px;
+  border:1px solid var(--border);
+}
 .subpanel.active{display:block}
-.panel a, .subpanel a{display:inline-block;background:#0F2A44;color:white;padding:10px 16px;border-radius:20px;text-decoration:none;font-weight:bold;margin-top:8px}
-.icono-grande{font-size:36px}
-footer{text-align:center;padding:20px;color:#4b5563;font-size:13px;font-weight:bold}
-#pantalla-codigo{position:fixed;top:0;left:0;width:100%;height:100%;background:#0F2A44;display:flex;align-items:center;justify-content:center;z-index:9999;padding:20px}
-#caja-codigo{background:#FAF8F3;border-radius:20px;padding:28px 22px;max-width:380px;width:100%;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
-#caja-codigo h2{color:#0F2A44;margin:0 0 8px;font-size:22px}
-#caja-codigo p{color:#555;font-size:14px;margin:0 0 16px;line-height:1.5}
-#caja-codigo input{width:100%;padding:14px;border:2px solid #d6d0c4;border-radius:12px;font-size:18px;text-align:center;font-weight:bold;letter-spacing:1px;margin-bottom:12px;outline:none;background:white}
-#caja-codigo button{width:100%;background:#0F2A44;color:white;border:0;padding:14px;border-radius:12px;font-size:16px;font-weight:bold;cursor:pointer}
-#mensaje-error{color:#dc2626;font-weight:bold;font-size:14px;margin-top:10px;display:none}
+.panel a, .subpanel a{
+  display:inline-block;
+  background:var(--navy);
+  color:#ffffff;
+  padding:9px 15px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:700;
+  margin-top:8px;
+}
+.panel a:hover, .subpanel a:hover{background:var(--teal)}
+.icono-grande{font-size:34px}
+
+footer{
+  position:relative;
+  z-index:1;
+  text-align:center;
+  padding:20px 16px;
+  color:var(--navy);
+  font-size:13px;
+  font-weight:700;
+  border-top:1px solid var(--border);
+  background:var(--paper-card);
+}
+
+#pantalla-codigo{
+  position:fixed;
+  top:0;left:0;width:100%;height:100%;
+  background:var(--navy);
+  display:flex;align-items:center;justify-content:center;
+  z-index:9999;padding:20px;
+}
+#caja-codigo{
+  background:var(--paper-card);
+  border-radius:20px;
+  padding:28px 22px;
+  max-width:380px;width:100%;
+  text-align:center;
+  box-shadow:0 12px 32px rgba(0,0,0,.35);
+  border:1px solid var(--border);
+}
+#caja-codigo h2{color:var(--navy);margin:0 0 8px;font-size:22px}
+#caja-codigo p{color:#475569;font-size:14px;margin:0 0 16px;line-height:1.5}
+#caja-codigo input{
+  width:100%;padding:14px;
+  border:2px solid var(--border);
+  border-radius:12px;font-size:18px;
+  text-align:center;font-weight:700;
+  letter-spacing:1px;margin-bottom:12px;
+  outline:none;background:#ffffff;color:var(--navy);
+}
+#caja-codigo button{
+  width:100%;background:var(--navy);color:white;border:0;
+  padding:14px;border-radius:12px;font-size:16px;
+  font-weight:700;cursor:pointer;
+}
+#caja-codigo button:hover{background:var(--teal)}
+#mensaje-error{color:#b91c1c;font-weight:700;font-size:14px;margin-top:10px;display:none}
 </style>
 </head>
 <body>
+<!-- Ilustración 2D decorativa en márgenes laterales -->
+<svg class="decor-lateral decor-izq" viewBox="0 0 120 460" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M24 52C24 34 38 22 56 22C74 22 88 34 88 52H24Z" fill="#F5E6BE" stroke="#C9982E" stroke-width="2.5"/>
+  <circle cx="64" cy="128" r="24" stroke="#7B5E8C" stroke-width="6" stroke-dasharray="7 5"/>
+  <circle cx="64" cy="128" r="9" fill="#E3D7EC" stroke="#7B5E8C" stroke-width="2.5"/>
+  <path d="M28 210L86 268M86 210L28 268" stroke="#46637F" stroke-width="6" stroke-linecap="round"/>
+  <rect x="26" y="330" width="66" height="54" rx="8" fill="#CFE8E5" stroke="#2A7B76" stroke-width="2.5"/>
+  <path d="M40 384V354H54V384M64 384V362H78V384" stroke="#2A7B76" stroke-width="2.5"/>
+</svg>
+<svg class="decor-lateral decor-der" viewBox="0 0 120 460" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect x="24" y="32" width="72" height="44" rx="6" fill="#D4DFEA" stroke="#46637F" stroke-width="2.5"/>
+  <rect x="18" y="76" width="84" height="8" rx="4" fill="#46637F"/>
+  <circle cx="60" cy="145" r="22" fill="#D5E7DC" stroke="#5C8D6E" stroke-width="2.5"/>
+  <path d="M60 167V128M60 144C46 144 40 134 40 124M60 150C74 150 80 140 80 130" stroke="#5C8D6E" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="28" y="235" width="64" height="82" rx="8" fill="#FAF7F0" stroke="#C8644B" stroke-width="2.5"/>
+  <line x1="42" y1="258" x2="78" y2="258" stroke="#C8644B" stroke-width="2.5"/>
+  <line x1="42" y1="276" x2="78" y2="276" stroke="#C8644B" stroke-width="2.5"/>
+  <line x1="42" y1="294" x2="66" y2="294" stroke="#C8644B" stroke-width="2.5"/>
+  <circle cx="62" cy="378" r="24" fill="#F4D4CB" stroke="#C8644B" stroke-width="2.5"/>
+</svg>
+
 <div id="pantalla-codigo">
   <div id="caja-codigo">
-    <div style="font-size:50px">🔒🎓</div>
+    <div style="font-size:48px">🔒🎓</div>
     <h2>SSC_C_017_5B</h2>
     <p>👩‍🏫 Habilitación para la Docencia<br>Escribe el código de acceso para entrar</p>
     <input type="text" id="input-codigo" placeholder="Escribe el código" autocomplete="off">
     <button type="button" id="btn-entrar" onclick="comprobarCodigo()">➡️ Entrar</button>
     <div id="mensaje-error">❌ Código incorrecto, inténtalo otra vez</div>
-    <p style="font-size:12px;color:#777;margin-top:16px">Si no tienes el código, pídeselo a tu profesora Angélica</p>
+    <p style="font-size:12px;color:#64748b;margin-top:16px">Si no tienes el código, pídeselo a tu profesora Angélica</p>
   </div>
 </div>
+
 <header>
-  <div class="cabecera-banner">
-    <img src="Gemini_Generated_Image_l33szil33szil33s.jpeg" alt="Ilustración de cabecera SSC_C_017_5B">
-  </div>
-  <div class="cabecera-texto">
-    <h1>🎓 SSC_C_017_5B - Habilitación para la Docencia</h1>
-    <p>📚 Grados A, B y C - 510 h - 👩‍🏫 Angélica Agudo Polo<br>👆 Pincha en un módulo para entrar</p>
+  <div class="cabecera-inner">
+    <div class="barra-superior-header">
+      <div class="marca-header">
+        <img src="Gemini_Generated_Image_l33szil33szil33s.jpeg" alt="Miniatura SSC_C_017_5B">
+        <span class="marca-titulo">SSC_C_017_5B - Habilitación para la Docencia</span>
+      </div>
+    </div>
+    <div class="cabecera-banner">
+      <img src="Gemini_Generated_Image_l33szil33szil33s.jpeg" alt="Ilustración de cabecera SSC_C_017_5B">
+    </div>
+    <div class="cabecera-texto">
+      <h1>🎓 SSC_C_017_5B - Habilitación para la Docencia</h1>
+      <p>📚 Grados A, B y C - 510 h - 👩‍🏫 Angélica Agudo Polo<br>👆 Pincha en un módulo para entrar</p>
+    </div>
   </div>
 </header>
+
 <main id="contenido"></main>
 <footer>Plataforma de Formación Profesional</footer>
+
 <script>
 const CODIGO_CORRECTO = "SSC2026";
 const ALUMNOS = [
@@ -165,6 +573,14 @@ const CUEST_EVAL_MP1783_UA2 = "https://forms.gle/7GP1hs78iZbv2yGv9";
 const CUEST_AUTO_MP1783_UA2 = "https://forms.gle/3xU9x7Uam43C1xDe7";
 const CRONOGRAMA_IMG = "CRONOGRAMA-CURSO.jpeg";
 const ICONOS = ["📚","✏️","💻","🎯","🧑‍🏫","🌟","📖","🎨"];
+const ESTILOS_MOD = [
+  {clase:"mod-teal", fill:"#CFE8E5", stroke:"#2A7B76"},
+  {clase:"mod-mustard", fill:"#F5E6BE", stroke:"#C9982E"},
+  {clase:"mod-terracotta", fill:"#F4D4CB", stroke:"#C8644B"},
+  {clase:"mod-sage", fill:"#D5E7DC", stroke:"#5C8D6E"},
+  {clase:"mod-slate", fill:"#D4DFEA", stroke:"#46637F"},
+  {clase:"mod-plum", fill:"#E3D7EC", stroke:"#7B5E8C"}
+];
 const MODULOS = [
 {codigo:"MP1705", nombre:"Programación Didáctica de los grados A, B y C", icono:"📘", color:"c1", desc:"📝 Aprende a programar tus clases - 5 unidades", uas:[
 ["El Sistema de Formación Profesional y su marco normativo","📜 Introducción al sistema y su normativa."],
@@ -239,10 +655,22 @@ function pintarInicio(){
   </div>
   <div class="rejilla-modulos">`;
   MODULOS.forEach((m,i)=>{
-    html += `<div class="tarjeta" onclick="moduloActivo=${i};pintarModulo();">
-      <div class="icono-principal ${m.color}">${m.icono}</div>
+    const est = ESTILOS_MOD[i % ESTILOS_MOD.length];
+    html += `<div class="tarjeta ${est.clase}" onclick="moduloActivo=${i};pintarModulo();">
+      <div class="mancha-wrap">
+        <svg class="mancha-svg" viewBox="0 0 110 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 18C38 6 76 7 90 24C103 40 94 70 72 76C48 82 14 73 10 51C7 35 10 27 22 18Z" fill="${est.fill}" stroke="${est.stroke}" stroke-width="1.8"/>
+          <circle cx="88" cy="18" r="2.2" fill="${est.stroke}"/>
+          <circle cx="95" cy="25" r="1.8" fill="${est.stroke}"/>
+          <circle cx="84" cy="27" r="1.5" fill="${est.stroke}"/>
+          <circle cx="19" cy="67" r="2" fill="${est.stroke}"/>
+          <circle cx="26" cy="72" r="1.6" fill="${est.stroke}"/>
+        </svg>
+        <div class="icono-principal">${m.icono}</div>
+      </div>
       <div class="tarjeta-texto">
-        <h3>${m.codigo} - ${m.nombre}</h3>
+        <div class="tarjeta-codigo">${m.codigo}</div>
+        <h3>${m.nombre}</h3>
         <p>${m.desc}</p>
       </div>
       <div class="tarjeta-pie">Entrar ➡️</div>
