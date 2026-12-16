@@ -172,6 +172,12 @@ const MANUAL_MP1783_UA3 = "MP1783/MP1783-UA3-Manual.pdf";
 const FICHA_MP1783_UA3_S1_F1 = "MP1783/MP1783-UA3-S1-Ficha1.docx";
 const FICHA_MP1783_UA3_S1_F2 = "MP1783/MP1783-UA3-S1-Ficha2.docx";
 const FICHA_MP1783_UA3_S1_F3 = "MP1783/MP1783-UA3-S1-Ficha3.docx";
+const PRES_MP1783_UA3 = "MP1783/MP1783-UA 3-Presentacion.pdf";
+const FICHA_MP1783_UA3_S2_F1 = "MP1783/MP1783-UA3-S2-Ficha1.docx";
+const FICHA_MP1783_UA3_S2_F2 = "MP1783/MP1783-UA3-S2-Ficha2.docx";
+const FICHA_MP1783_UA3_S2_CONSIGNA = "MP1783/MP1783-UA3-S2-Ficha-Consigna.docx";
+const CUEST_AUTO_MP1783_UA3 = "https://forms.gle/zUoSzFPtmtWy6zpy8";
+const CUEST_EVAL_MP1783_UA3 = "https://forms.gle/watFYwHHVZtAsHML8";
 const CRONOGRAMA_IMG = "CRONOGRAMA-CURSO.jpeg";
 const ICONOS = ["📚","✏️","💻","🎯","🧑‍🏫","🌟","📖","🎨"];
 const MODULOS = [
@@ -415,9 +421,9 @@ function pintarModulo(){
       cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 2</b><br>Accede a los formularios de la unidad:<br><br><a href="${CUEST_EVAL_MP1783_UA2}" target="_blank">📋 ➡️ Cuestionario UA2</a><br><br><a href="${CUEST_AUTO_MP1783_UA2}" target="_blank">🪞 ➡️ Cuestionario de Autoevaluación UA2</a>`;
       } else if(m.codigo==="MP1783" && idx===2){
   manualHTML = `<div class="icono-grande">📖</div><b>Manual - Unidad 3</b><br>Evaluación, calificación y análisis de los aprendizajes.<br><br><a href="${MANUAL_MP1783_UA3}" download>📥 ➡️ Descargar Manual UA3 (PDF)</a>`;
-  presHTML = `<div class="icono-grande">📽️</div><b>Presentación - Unidad 3</b><br>Aquí irá la presentación de la Unidad 3.`;
-  fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 3</b><br>Pincha en cada sesión 👇<div class="subtabs"><button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button></div><div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1783_UA3_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Evaluación vs. calificación y ponderación de evidencias)</a><br><br><a href="${FICHA_MP1783_UA3_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Registro trazable y plan individualizado de recuperación)</a><br><br><a href="${FICHA_MP1783_UA3_S1_F3}" download>📝 ➡️ Ficha 3 - Sesión 1 (Caso de conflicto, defensa de criterio y debate de cierre)</a></div>`;
-  cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 3</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
+  presHTML = `<div class="icono-grande">📽️</div><b>Presentación - Unidad 3</b><br>Evaluación, calificación y análisis de los aprendizajes.<br><br><a href="${PRES_MP1783_UA3}" download>📊 ➡️ Descargar Presentación UA3 (PDF)</a>`;
+  fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas - Unidad 3</b><br>Pincha en cada sesión 👇<div class="subtabs"><button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">📄 Sesión 1</button><button type="button" onclick="mostrarSesion(event,'${id}','s2')">📄 Sesión 2</button></div><div class="subpanel active" id="${id}-s1"><b>📄 Sesión 1</b><br><br><a href="${FICHA_MP1783_UA3_S1_F1}" download>📝 ➡️ Ficha 1 - Sesión 1 (Evaluación vs. calificación y ponderación de evidencias)</a><br><br><a href="${FICHA_MP1783_UA3_S1_F2}" download>📝 ➡️ Ficha 2 - Sesión 1 (Registro trazable y plan individualizado de recuperación)</a><br><br><a href="${FICHA_MP1783_UA3_S1_F3}" download>📝 ➡️ Ficha 3 - Sesión 1 (Caso de conflicto, defensa de criterio y debate de cierre)</a></div><div class="subpanel" id="${id}-s2"><b>📄 Sesión 2</b><br><br><a href="${FICHA_MP1783_UA3_S2_F1}" download>📝 ➡️ Ficha 1 - Sesión 2 (Del dato al diagnóstico)</a><br><br><a href="${FICHA_MP1783_UA3_S2_F2}" download>📝 ➡️ Ficha 2 - Sesión 2 (Propuesta de mejora y seguimiento)</a><br><br><a href="${FICHA_MP1783_UA3_S2_CONSIGNA}" download>🎨 ➡️ Ficha-consigna - Sesión 2 (Puesta en común visual · RA 7)</a></div>`;
+  cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 3</b><br>Accede a los formularios de la unidad:<br><br><a href="${CUEST_EVAL_MP1783_UA3}" target="_blank">📋 ➡️ Cuestionario de evaluación UA3</a><br><br><a href="${CUEST_AUTO_MP1783_UA3}" target="_blank">✨ ➡️ Cuestionario de autoevaluación UA3</a>`;
     } else {
       manualHTML = `<div class="icono-grande">📘📚</div><b>Manual</b><br>Aquí va solo el manual de esta unidad.`;
       presHTML = `<div class="icono-grande">🎨🖥️</div><b>Presentación</b><br>Aquí va solo la presentación de esta unidad.`;
