@@ -188,6 +188,10 @@ const CUEST_AUTO_MP1783_UA4 = "https://forms.gle/uwXmpMpAgjfnbbG69";
 const FICHA_MP1783_UA4_S2_F1 = "MP1783/MP1783-UA4-S2-Ficha1.docx";
 const FICHA_MP1783_UA4_S2_F2 = "MP1783/MP1783-UA4-S2-Ficha2.docx";
 const FICHA_MP1783_UA4_S2_F3 = "MP1783/MP1783-UA4-S2-Ficha3.docx";
+const MANUAL_MP1784_UA1 = "MP1784/MP1784-UA1-Manual.pdf";
+const FICHA_MP1784_UA1_S1_F1 = "MP1784/MP1784-UA1-S1-Ficha1.docx";
+const FICHA_MP1784_UA1_S1_F2 = "MP1784/MP1784-UA1-S1-Ficha2.docx";
+const FICHA_MP1784_UA1_S1_F3 = "MP1784/MP1784-UA1-S1-Ficha3.docx";
 const CRONOGRAMA_IMG = "CRONOGRAMA-CURSO.jpeg";
 const ICONOS = ["📚","✏️","💻","🎯","🧑‍🏫","🌟","📖","🎨"];
 const MODULOS = [
@@ -438,6 +442,11 @@ function pintarModulo(){
         manualHTML = `<div class="icono-grande">📖</div><b>Manual - Unidad 4</b><br>Evaluación de la calidad y mejora del proceso formativo.<br><br><a href="${MANUAL_MP1783_UA4}" download>📥 ➡️ Descargar Manual UA4 (PDF)</a>`;
         presHTML = `<div class="icono-grande">📽️</div><b>Presentación - Unidad 4</b><br>Evaluación de la calidad y mejora del proceso formativo.<br><br><a href="${PRES_MP1783_UA4}" download>📊 ➡️ Descargar Presentación UA4 (PDF)</a>`;        
         fichasHTML = `<div class="icono-grande">🗂️</div><b>Fichas - Unidad 4</b><br>Pincha en cada sesión<div class="subtabs"><button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">Sesión 1</button><button type="button" onclick="mostrarSesion(event,'${id}','s2')">Sesión 2</button></div><div class="subpanel active" id="${id}-s1"><b>Sesión 1</b><br><br><a href="${FICHA_MP1783_UA4_S1_F1}" download>📄 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="${FICHA_MP1783_UA4_S1_F2}" download>📄 ➡️ Ficha 2 - Sesión 1</a><br><br><a href="${FICHA_MP1783_UA4_S1_F3}" download>📄 ➡️ Ficha 3 - Sesión 1</a></div><div class="subpanel" id="${id}-s2"><b>Sesión 2</b><br><br><a href="${FICHA_MP1783_UA4_S2_F1}" download>📄 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="${FICHA_MP1783_UA4_S2_F2}" download>📄 ➡️ Ficha 2 - Sesión 2</a><br><br><a href="${FICHA_MP1783_UA4_S2_F3}" download>📄 ➡️ Ficha 3 - Sesión 2</a></div>`;        cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 4</b><br>Accede a los formularios de la unidad:<br><br><a href="${CUEST_MP1783_UA4}" target="_blank">📋 ➡️ Cuestionario de evaluación UA4</a><br><br><a href="${CUEST_AUTO_MP1783_UA4}" target="_blank">✨ ➡️ Cuestionario de autoevaluación UA4</a>`;
+      } else if (m.codigo === "MP1784" && idx === 0) {
+        manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 1</b><br>Desarrollo de estrategias facilitadoras del proceso de aprendizaje.<br><br><a href="${MANUAL_MP1784_UA1}" download>📥 ➡️ Descargar Manual UA1 (PDF)</a>`;
+        presHTML = `<div class="icono-grande">📽️</div><b>Presentación - Unidad 1</b><br>Aún no hay presentación enlazada en esta unidad.`;
+        fichasHTML = `<div class="icono-grande">🗂️</div><b>Fichas - Unidad 1</b><br>Pincha en cada sesión<div class="subtabs"><button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">Sesión 1</button></div><div class="subpanel active" id="${id}-s1"><b>Sesión 1</b><br><br><a href="${FICHA_MP1784_UA1_S1_F1}" download>📄 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="${FICHA_MP1784_UA1_S1_F2}" download>📄 ➡️ Ficha 2 - Sesión 1</a><br><br><a href="${FICHA_MP1784_UA1_S1_F3}" download>📄 ➡️ Ficha 3 - Sesión 1</a></div>`;
+        cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 1</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
       } else {
         manualHTML = `<div class="icono-grande">📘📚</div><b>Manual</b><br>Aquí va solo el manual de esta unidad.`;
         presHTML = `<div class="icono-grande">📽️</div><b>Presentación - Unidad 4</b><br>Evaluación de la calidad y mejora del proceso formativo.<br><br><a href="${PRES_MP1783_UA4}" download>📊 ➡️ Descargar Presentación UA4 (PDF)</a>`;
