@@ -459,16 +459,17 @@ function pintarModulo(){
         presHTML = `<div class="icono-grande">📽️</div><b>Presentación - Unidad 1</b><br>Sesiones 1 y 2 · Caso práctico: Alba y la formación en Navidad.<br><br><a href="${PRES_MP1784_UA1}" download>📊 ➡️ Descargar Presentación UA1 (PDF)</a>`;
         fichasHTML = `<div class="icono-grande">🗂️</div><b>Fichas - Unidad 1</b><br>Pincha en cada sesión<div class="subtabs"><button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">Sesión 1</button><button type="button" onclick="mostrarSesion(event,'${id}','s2')">Sesión 2</button></div><div class="subpanel active" id="${id}-s1"><b>Sesión 1</b><br><br><a href="${FICHA_MP1784_UA1_S1_F1}" download>📄 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="${FICHA_MP1784_UA1_S1_F2}" download>📄 ➡️ Ficha 2 - Sesión 1</a><br><br><a href="${FICHA_MP1784_UA1_S1_F3}" download>📄 ➡️ Ficha 3 - Sesión 1</a></div><div class="subpanel" id="${id}-s2"><b>Sesión 2</b><br><br><a href="${FICHA_MP1784_UA1_S2_F1}" download>📄 ➡️ Ficha 1 - Sesión 2</a><br><br><a href="${FICHA_MP1784_UA1_S2_F2}" download>📄 ➡️ Ficha 2 - Sesión 2</a><br><br><a href="${FICHA_MP1784_UA1_S2_F3}" download>📄 ➡️ Ficha 3 - Sesión 2</a></div>`;
         cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 1</b><br>Accede a los formularios de la unidad:<br><br><a href="${CUEST_AUTO_MP1784_UA1}" target="_blank">✨ ➡️ Cuestionario de autoevaluación UA1</a><br><br><a href="${CUEST_EVAL_MP1784_UA1}" target="_blank">📋 ➡️ Cuestionario de evaluación UA1</a>`;
-      } else {
-        manualHTML = `<div class="icono-grande">📘📚</div><b>Manual</b><br>Aquí va solo el manual de esta unidad.`;
-        presHTML = `<div class="icono-grande">📽️</div><b>Presentación - Unidad 4</b><br>Evaluación de la calidad y mejora del proceso formativo.<br><br><a href="${PRES_MP1783_UA4}" download>📊 ➡️ Descargar Presentación UA4 (PDF)</a>`;
-        fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas</b><br>Aquí van las fichas de esta unidad.`;
-        cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
       } else if (m.codigo === "MP1784" && idx === 1) {
         manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 2</b><br>Cohesión y participación activa del alumnado.<br><br><a href="${MANUAL_MP1784_UA2}" download>📥 ➡️ Descargar Manual UA2 (PDF)</a>`;
         presHTML = `<div class="icono-grande">📽️</div><b>Presentación - Unidad 2</b><br>Sesiones 1 y 2 · Alba y su grupo: cohesión y participación.<br><br><a href="${PRES_MP1784_UA2}" download>📊 ➡️ Descargar Presentación UA2 (PDF)</a>`;
         fichasHTML = `<div class="icono-grande">🗂️</div><b>Fichas - Unidad 2</b><br>Pincha en cada sesión<div class="subtabs"><button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">Sesión 1</button></div><div class="subpanel active" id="${id}-s1"><b>Sesión 1</b><br><br><a href="${FICHA_MP1784_UA2_S1_F1}" download>📄 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="${FICHA_MP1784_UA2_S1_F2}" download>📄 ➡️ Ficha 2 - Sesión 1</a></div>`;
         cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 2</b><br>Accede a los formularios de la unidad:<br><br><a href="${CUEST_AUTO_MP1784_UA2}" target="_blank">✨ ➡️ Cuestionario de autoevaluación UA2</a><br><br><a href="${CUEST_EVAL_MP1784_UA2}" target="_blank">📋 ➡️ Cuestionario de evaluación UA2</a>`;
+      } else {
+        manualHTML = `<div class="icono-grande">📘📚</div><b>Manual</b><br>Aquí va solo el manual de esta unidad.`;
+        presHTML = `<div class="icono-grande">📽️</div><b>Presentación</b><br>Evaluación de la calidad y mejora del proceso formativo.<br><br><a href="${PRES_MP1783_UA4}" download>📊 ➡️ Descargar Presentación UA4 (PDF)</a>`;
+        fichasHTML = `<div class="icono-grande">📄📝</div><b>Fichas</b><br>Aquí van las fichas de esta unidad.`;
+        cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios</b><br>Aún no hay cuestionarios enlazados en esta unidad.`;
+    
     }
     let botonesAlumnos = "";
     let panelesAlumnos = "";
