@@ -202,6 +202,9 @@ const MANUAL_MP1784_UA2 = "MP1784/MP1784-UA2-Manual.pdf";
 const PRES_MP1784_UA2 = "MP1784/MP1784-UA2-Presentacion.pdf";
 const FICHA_MP1784_UA2_S1_F1 = "MP1784/MP1784-UA2-S1-Ficha1.docx";
 const FICHA_MP1784_UA2_S1_F2 = "MP1784/MP1784-UA2-S1-Ficha2.docx";
+const FICHA_MP1784_UA2_S2_F1 = "MP1784/MP1784-UA2-S2-Ficha1.docx";
+const ESCALA_MP1784_UA2_S2 = "MP1784/MP1784-UA2-S2-Escala de observación-roleplaying.docx";
+const FICHA_MP1784_UA2_S2_F2 = "MP1784/MP1784-UA2-S2-Ficha2.docx";
 const CUEST_AUTO_MP1784_UA2 = "https://forms.gle/fRYoNHNZoPCsuaJq9";
 const CUEST_EVAL_MP1784_UA2 = "https://forms.gle/MBwJBhYPGn8BgEaD8";
 const CRONOGRAMA_IMG = "CRONOGRAMA-CURSO.jpeg";
@@ -462,7 +465,7 @@ function pintarModulo(){
       } else if (m.codigo === "MP1784" && idx === 1) {
         manualHTML = `<div class="icono-grande">📘</div><b>Manual - Unidad 2</b><br>Cohesión y participación activa del alumnado.<br><br><a href="${MANUAL_MP1784_UA2}" download>📥 ➡️ Descargar Manual UA2 (PDF)</a>`;
         presHTML = `<div class="icono-grande">📽️</div><b>Presentación - Unidad 2</b><br>Sesiones 1 y 2 · Alba y su grupo: cohesión y participación.<br><br><a href="${PRES_MP1784_UA2}" download>📊 ➡️ Descargar Presentación UA2 (PDF)</a>`;
-        fichasHTML = `<div class="icono-grande">🗂️</div><b>Fichas - Unidad 2</b><br>Pincha en cada sesión<div class="subtabs"><button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">Sesión 1</button></div><div class="subpanel active" id="${id}-s1"><b>Sesión 1</b><br><br><a href="${FICHA_MP1784_UA2_S1_F1}" download>📄 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="${FICHA_MP1784_UA2_S1_F2}" download>📄 ➡️ Ficha 2 - Sesión 1</a></div>`;
+        fichasHTML = `<div class="icono-grande">🗂️</div><b>Fichas - Unidad 2</b><br>Pincha en cada sesión<div class="subtabs"><button type="button" class="active" onclick="mostrarSesion(event,'${id}','s1')">Sesión 1</button><button type="button" onclick="mostrarSesion(event,'${id}','s2')">Sesión 2</button></div><div class="subpanel active" id="${id}-s1"><b>Sesión 1</b><br><br><a href="${FICHA_MP1784_UA2_S1_F1}" download>📄 ➡️ Ficha 1 - Sesión 1</a><br><br><a href="${FICHA_MP1784_UA2_S1_F2}" download>📄 ➡️ Ficha 2 - Sesión 1</a></div><div class="subpanel" id="${id}-s2"><b>Sesión 2</b><br><br><a href="${FICHA_MP1784_UA2_S2_F1}" download>📄 ➡️ Ficha 1 - Caso de conflicto</a><br><br><a href="${ESCALA_MP1784_UA2_S2}" download>📋 ➡️ Escala de observación del role-playing</a><br><br><a href="${FICHA_MP1784_UA2_S2_F2}" download>📄 ➡️ Ficha 2 - Seguimiento y corrección</a></div>`;
         cuestHTML = `<div class="icono-grande">📝✅</div><b>Cuestionarios - Unidad 2</b><br>Accede a los formularios de la unidad:<br><br><a href="${CUEST_AUTO_MP1784_UA2}" target="_blank">✨ ➡️ Cuestionario de autoevaluación UA2</a><br><br><a href="${CUEST_EVAL_MP1784_UA2}" target="_blank">📋 ➡️ Cuestionario de evaluación UA2</a>`;
       } else {
         manualHTML = `<div class="icono-grande">📘📚</div><b>Manual</b><br>Aquí va solo el manual de esta unidad.`;
